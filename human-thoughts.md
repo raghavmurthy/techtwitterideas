@@ -185,6 +185,15 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/vincent_koc/status/2122544377511956702 · 2026-11-17 (UTC); follow-up reply https://x.com/vincent_koc/status/2123265246647431324  
 **Why it matters for builders:** With agents writing most code, the durable skill is defining "done" in checks a machine can run (acceptance tests, play-mode tests, performance budgets) and keeping those checks out of the agent's reach.
 
+### Prompts should feel a little delusional
+**Who:** lauren (@poteto), who works on Grok at SpaceXSI, per the X bio.  
+**Take:** The whole post is a short argument for setting goals for coding agents that sound unreasonable. Rather than asking for small, safe edits, the post suggests prompts that "feel a little delusional", and gives four examples: make the code 100x faster; delete half the codebase without breaking anything; turn every bug ever fixed into a property test; and find all implicit invariants, then formally prove them or find counterexamples. The implied point is that capable agents are underused when asked for modest changes, and that ambitious targets, paired with tests and proofs as guard rails, are where the leverage is. Replies add that the property-test idea means a codebase stops relearning the same lesson, and others suggest escalation prompts such as "go one step further".
+
+> **@poteto:** your prompts should feel a little delusional: make this 100x faster; delete half the codebase without breaking anything; turn every bug we've ever fixed into a property test; find all implicit invariants, formally prove them or find counterexamples
+
+**Post:** https://x.com/poteto/status/2126754224843473374 · 2026-11-28 (UTC)  
+**Why it matters for builders:** Try one "delusional" pass on a real project, such as halving a build's size or turning past bug fixes into regression tests, with tests as the safety net, instead of only asking agents for incremental tweaks.
+
 ## Cost and tooling
 
 ### Agents can now out-build big rewrite teams

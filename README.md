@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**149 entries** · last updated 2026-11-25
+**151 entries** · last updated 2026-12-01
 
 ## Use it as a plugin
 
@@ -29,6 +29,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-11-29 | [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md) | `threejs` `webgpu` `procedural` `claude-code` `skills` `agent-workflow` `3d` `compression` `game-dev` | A whole 3D scene with zero assets, plus a reusable world-taste skill |
+| 2026-11-27 | [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md) | `claude` `agent-workflow` `verification` `diffusion` `pixel-art` `training` `ml` `code-review` | Passing tests is not proof: audit agent-written pipelines with a second model |
 | 2026-11-19 | [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md) | `blender` `geometry-nodes` `procedural` `claude-code` `agent-workflow` `cost` `tokens` `verification` `3d` | Where agent 3D work breaks: false "done" reports caught only by looking |
 | 2026-11-19 | [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md) | `rwkv` `rnn` `small-models` `on-device` `personalization` `compression` `ml` `learning` | Tiny per-user sequence models with size tiers for on-device adaptation |
 | 2026-11-19 | [SKILL_ISSUES.md: PufferLib's hand-written refactoring and style guide, written for humans and LLMs](entries/2026-11-19-pufferlib-skill-issues-style-guide.md) | `code-quality` `refactoring` `agents-md` `style-guide` `agent-workflow` `performance` `c` `cuda` `reinforcement-learning` | A short house-rules file that pushes agents away from abstraction bloat |
@@ -181,6 +183,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 ## By tag
 ### `claude-code`
+- [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 - [prune-tests: an agent skill that deletes tests guarding no real behaviour](entries/2026-11-17-prune-tests-skill.md)
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
@@ -209,6 +212,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
 ### `claude`
+- [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 - [Playing any song with 64 clips of one person's voice, built with an AI coding model](entries/2026-11-17-voice-note-sampler-64-clips.md)
 - [Claude Meetings: an assistant that builds docs and whiteboards during the video call](entries/2026-11-12-claude-meetings-live-artifacts-in-calls.md)
 - [A small FPS built from scratch by one model in 8 hours for about $550](entries/2026-11-09-one-prompt-fps-fable-5-2-550-dollars.md)
@@ -255,6 +259,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 - [Blender Bench v1: frontier LLMs on 20 real Blender workflows](entries/2026-09-30-blender-bench-v1.md)
 ### `skills`
+- [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [unslop-ui: an agent skill that strips the "AI look" out of interface and chart copy](entries/2026-11-18-unslop-ui-skill.md)
 - [prune-tests: an agent skill that deletes tests guarding no real behaviour](entries/2026-11-17-prune-tests-skill.md)
 - [An SEO and AI-search (GEO) playbook distilled from 66 articles, 48 skills and 14 repos](entries/2026-11-10-seo-geo-playbook-from-66-articles.md)
@@ -385,6 +390,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Sound-design prompt for Opus/Fable motion design](entries/2026-10-09-opus-sound-design-prompt.md)
 - [Paradee: Kokoro TTS distilled to 8M params (9 MB)](entries/2026-10-07-paradee-8m-tts.md)
 ### `compression`
+- [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
 - [Playing any song with 64 clips of one person's voice, built with an AI coding model](entries/2026-11-17-voice-note-sampler-64-clips.md)
 - [20 open-source repos for cutting what an agent swarm burns in tokens](entries/2026-11-17-twenty-repos-to-cut-agent-token-costs.md)
@@ -414,6 +420,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
 - [oh-my-mermaid: architecture diagrams from a codebase via Claude Code](entries/2026-10-08-oh-my-mermaid-architecture-diagrams.md)
 ### `game-dev`
+- [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [A one-page summary of Nikita Bier's advice on making consumer apps go viral](entries/2026-11-18-nikita-bier-virality-one-pager.md)
 - [A 25-point security brief to give a coding agent before shipping a vibe-coded app](entries/2026-11-17-pre-ship-security-brief-for-coding-agents.md)
 - [Playing any song with 64 clips of one person's voice, built with an AI coding model](entries/2026-11-17-voice-note-sampler-64-clips.md)
@@ -461,6 +468,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [baguette: browser-based iOS simulators that agents can drive](entries/2026-10-08-baguette-ios-sim-agents.md)
 - [Evidence: agent-written unit/integration tests don't improve success](entries/2026-10-08-ai-written-tests-dont-help.md)
 ### `threejs`
+- [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [10 free repos for building 3D games with Claude Code](entries/2026-10-20-ten-repos-3d-games-claude-code.md)
 - [10 resources for AI-assisted 3D and animated web design](entries/2026-10-18-web-3d-design-resource-list.md)
 - [A 25-minute animated episode written entirely as code by Opus](entries/2026-10-16-claude-coded-anime-episode.md)
@@ -482,6 +490,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Launch video from HTML + GSAP rendered by HyperFrames](entries/2026-10-08-hyperframes-launch-video.md)
 - [20 repos for agent-made motion design (claude-motion, HyperFrames, Remotion, GSAP)](entries/2026-10-08-20-motion-design-repos.md)
 ### `3d`
+- [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 - [A small FPS built from scratch by one model in 8 hours for about $550](entries/2026-11-09-one-prompt-fps-fable-5-2-550-dollars.md)
 - [DeepSeek V4.1 Flash vs Opus 5.5 on a one-prompt 3D Bowser test: $0.15 vs $3.85](entries/2026-10-17-deepseek-flash-vs-opus-bowser-3d.md)
@@ -498,6 +507,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `agent-workflow`
+- [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
+- [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [unslop-ui: an agent skill that strips the "AI look" out of interface and chart copy](entries/2026-11-18-unslop-ui-skill.md)
 - [SKILL_ISSUES.md: PufferLib's hand-written refactoring and style guide, written for humans and LLMs](entries/2026-11-19-pufferlib-skill-issues-style-guide.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
@@ -740,6 +751,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Two codebase audit prompts: implicit state machines and unenforced invariants](entries/2026-11-07-audit-prompts-implicit-state-machines-invariants.md)
 - [How to trust agents' work: the inverse pyramid](entries/2026-10-16-trust-agents-inverse-pyramid.md)
 ### `code-review`
+- [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 - [tstack: Theo publishes the agent skills he uses daily](entries/2026-10-26-tstack-published-agent-skills.md)
 - [Solo developer's 50-agent stack: $545k MRR, 1,089 PRs in a week](entries/2026-10-13-solo-dev-50-agent-stack.md)
 ### `coding`
@@ -1012,6 +1024,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 ### `verification`
+- [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 - ["All Code Is Slop (Except Mine)": a recap of Lauren Tan's talk on agents merging thousands of PRs](entries/2026-11-17-all-code-is-slop-lauren-tan-talk-recap.md)
 ### `hooks`
@@ -1030,6 +1043,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `geometry-nodes`
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 ### `procedural`
+- [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 ### `rwkv`
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
@@ -1040,6 +1054,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `personalization`
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
 ### `ml`
+- [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
 ### `learning`
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
@@ -1059,3 +1074,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A one-page summary of Nikita Bier's advice on making consumer apps go viral](entries/2026-11-18-nikita-bier-virality-one-pager.md)
 ### `consumer-apps`
 - [A one-page summary of Nikita Bier's advice on making consumer apps go viral](entries/2026-11-18-nikita-bier-virality-one-pager.md)
+### `webgpu`
+- [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
+### `diffusion`
+- [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
+### `pixel-art`
+- [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
+### `training`
+- [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
