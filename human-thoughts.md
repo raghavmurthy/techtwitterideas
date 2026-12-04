@@ -334,3 +334,37 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 
 **Post:** https://x.com/levelsio/status/2122656870993129851 · 2026-11-17 (UTC); follow-up https://x.com/levelsio/status/2122667481412116624  
 **Why it matters for builders:** Keep a protected slot for no-goal prototypes (a toy shader, a weird mechanic, a tiny tool) and judge them only after they exist; pressure for results too early is how promising experiments get abandoned.
+
+## AI labs and safety
+
+### Labs racing "for safety" can make cooperation on safety harder
+**Who:** Shaya Zarkesh (@shaya_zarkesh), "Ex-Anthropic. Working on human alignment problems," per his X bio; in his published letter he says he joined Anthropic in October 2024, did computer-use reinforcement learning research, went on to lead an internal research infrastructure team, and quit about three months before writing.  
+**Take:** He says he left Anthropic partly because he no longer felt confident the world was better off for its existence, and wrote an open letter to former colleagues explaining why. His core argument is a paradox of competitive altruism: if a lab believes it is more likely than its rivals to do good, then staying ahead becomes an altruistic act, which makes it easier to justify compromising on safety principles to stay at the frontier. He traces how, in his view, the strategy drifted from debating whether to push the frontier at all, to staying near it without accelerating it, to actively pushing toward recursive self-improvement, and he argues this has accelerated the race overall. The second half of the argument is about trust. Because the case for racing rests on distrusting competitors, he says a lab has an incentive to read rivals' safety moves as strategic rather than sincere, since a sincere rival would force it to question whether its own acceleration helped. His example: OpenAI published its pretraining (perplexity) loss and proposed it as a basis for shared limits, which he calls a real olive branch, while Dario Amodei's recent essay answered it in one sentence; meanwhile Anthropic's own concessions (embedded external evaluators, a delayed pretraining run) went unacknowledged in Sam Altman's essay. He credits Anthropic with genuine safety work and calls its leaders altruistic, admits he didn't see his own motivated reasoning until he left, and says dueling essays won't converge in time. His ask to former colleagues: get to know people at other labs, assume good intentions, push for collaboration, and get the two CEOs talking, because mutual trust takes time to build. He ends by saying it isn't too late for Anthropic to become the institution he hoped it would be.
+
+> **@shaya_zarkesh:** I worry that Anthropic's belief that it needs to stay ahead for the sake of AI safety has both accelerated the AI race and made it considerably harder to bring it under control.
+>
+> **@shaya_zarkesh:** But if you believe you're more likely than your competitors to do good in the world, staying ahead becomes an altruistic act. It also tempts you to read your competitor’s safety moves as strategic.
+>
+> **@shaya_zarkesh:** I didn't fully appreciate the extent to which this kind of motivated reasoning had shaped my own judgment until I left.
+>
+> **@shaya_zarkesh:** To my former colleagues: get to know more people at the other labs. Assume good intentions. Push for collaboration. Get Dario and Sam talking.
+
+Replies are mostly hostile or off-topic; the substantive pushback is a biosecurity and AI-safety scientist arguing that nobody can know whether a slowdown would be net positive, and another reply asking whether a safety strategy that requires winning the race solves the coordination problem or becomes part of it.
+
+**Post:** https://x.com/shaya_zarkesh/status/2127832540467933197 · 2026-12-01 (UTC); full letter https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism  
+**Why it matters for builders:** Anyone building on frontier models depends on how the labs pace releases and policies; an insider account of why the labs talk past each other is useful context for model-access, pricing and policy shifts, though it is one former employee's view.
+
+## Leadership
+
+### Past a certain level, reasons for missing a goal stop mattering
+**Who:** Alan Chang (@alanchanguk), building Fuse Energy and previously employee #3 at Revolut, per his X bio.  
+**Take:** He recounts failing to launch Revolut's international markets on time. When he went to Revolut's CEO, Nik Storonsky, to explain why, he was sent an article about Steve Jobs instead of being heard out. The gist of the article, as he tells it: if a janitor can't empty the trash because the office locks were changed, that is irritating but acceptable, because he is the janitor; somewhere between the janitor and a VP, reasons stop mattering. He says he first thought this was unfair and resisted it, then sat with it and concluded his CEO was right. He now sends the same article to every leader at his company who explains why they missed a goal. His rule: if you lead an area and it succeeds you get all the credit, if it fails you get all the blame, and why doesn't matter. Replies identify the source as Adam Lashinsky's 2011 Fortune reporting on how Apple works (later the book *Inside Apple*). The main pushback in the replies is that the rule breaks down if a leader ignores a report of being blocked: then the blocker belongs to whoever didn't act on it.
+
+> **@alanchanguk:** The gist: If a janitor can't collect the trash because the office locks were changed, that's irritating, but acceptable. He's the janitor. Somewhere between the janitor and the VP, reasons stop mattering.
+>
+> **@alanchanguk:** If you lead an area and it succeeds, you get all the credit. If it fails, you get all the blame. It doesn't matter why.
+>
+> **@Exogynous:** That depends on whether You told the people with the ability to make it happen that you were blocked by something and they did not act on it and unblock it.
+
+**Post:** https://x.com/alanchanguk/status/2127779767017460091 · 2026-12-01 (UTC)  
+**Why it matters for builders:** For a solo or small-team project the owner is the VP: a slipped launch date is a planning problem to own (scope, buffers, raising blockers early), not something external dependencies explain away.
