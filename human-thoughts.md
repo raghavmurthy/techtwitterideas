@@ -335,6 +335,17 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/levelsio/status/2122656870993129851 · 2026-11-17 (UTC); follow-up https://x.com/levelsio/status/2122667481412116624  
 **Why it matters for builders:** Keep a protected slot for no-goal prototypes (a toy shader, a weird mechanic, a tiny tool) and judge them only after they exist; pressure for results too early is how promising experiments get abandoned.
 
+### Explain a system by starting naive and adding fixes for each failure
+**Who:** Nathan Baschez (@nbaschez), product design at Notion and AI scout at True Ventures, previously co-founder of Lex and Every and first employee at Substack, per his X bio.  
+**Take:** Quoting a short explainer video about making sugar from sugarcane, he says he likes this way of explaining how things work. Instead of presenting the final design and walking through it one component at a time, you start with the naive version, show how it fails, then add complexity step by step, each step solving one failure mode. That is the whole post; his follow-ups in the thread are a link and an emoji.
+
+> **@nbaschez:** Instead of starting with the final design and going through one component at a time, start with the naive version, show how it fails, then gradually add complexity to solve each failure mode
+
+Replies tie it to Gall's law (working complex systems evolve from simple ones) and ask for the same treatment of the tax code; one reply notes that some steps in the quoted video look invented, so the format can make a story feel more accurate than it is.
+
+**Post:** https://x.com/nbaschez/status/2129345324418310653 · 2026-12-05 (UTC)  
+**Why it matters for builders:** It is a good structure for tutorials, onboarding and design docs, and for briefing agents: show the naive version and its failures so each added piece of complexity has a stated reason.
+
 ## AI labs and safety
 
 ### Labs racing "for safety" can make cooperation on safety harder
@@ -353,6 +364,21 @@ Replies are mostly hostile or off-topic; the substantive pushback is a biosecuri
 
 **Post:** https://x.com/shaya_zarkesh/status/2127832540467933197 · 2026-12-01 (UTC); full letter https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism  
 **Why it matters for builders:** Anyone building on frontier models depends on how the labs pace releases and policies; an insider account of why the labs talk past each other is useful context for model-access, pricing and policy shifts, though it is one former employee's view.
+
+### Frontier Claude models were trained with under 1e26 FLOPs, so compute thresholds miss powerful models
+**Who:** Sam McCandlish (@Sam_McCandlish), Responsible Scaling Officer and co-founder of Anthropic, per his X bio.  
+**Take:** He says people overestimate how much compute goes into training Anthropic's models: most Claude models released this year, including frontier-pushing ones, were trained with less than 1e26 FLOPs, many with considerably less. He draws two implications. On pacing, training compute is a weaker guide to the speed of the frontier than many assume, because a large share of recent capability gains came from better algorithms; as AI does more of that research, progress could keep accelerating without training runs getting much bigger. Compute still matters enormously for AI R&D, but he argues any pacing regime has to track what models can do and how fast AI is speeding up research, not just training-run size. On regulation, rules that start only at 1e26 can miss very powerful models; he says California's recent review found that relying on that line alone kept some incidents out of scope, which is why Anthropic called 1e26 a starting point when endorsing SB 53 and has proposed covering large developers' models from 1e25 since June. He adds that the lower line would likely hit Anthropic harder than most, since he believes it trains more efficiently than peers, that labs usually keep these numbers private for competitive reasons, and that sharing them is costly but too important to withhold.
+
+> **@Sam_McCandlish:** Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many cases they used considerably less.
+>
+> **@Sam_McCandlish:** A huge proportion of recent capability gains has come from better algorithms. As AI does more of that research, progress could continue to speed up without training runs necessarily getting dramatically larger.
+>
+> **@Sam_McCandlish:** Re: regulation, rules that only start at 1e26 can miss really powerful models.
+
+Replies question whether the figure covers pre-training only or all training including reinforcement learning, and one pushes back that a company with Anthropic's cash cannot claim a lower line hurts it more in relative terms.
+
+**Post:** https://x.com/Sam_McCandlish/status/2128885908955160845 · 2026-12-04 (UTC)  
+**Why it matters for builders:** If capability is decoupling from raw training compute, smaller and more efficient models will keep improving quickly, which favours on-device and low-cost inference plans; and the regulatory line that defines "frontier" may move down.
 
 ## Leadership
 
