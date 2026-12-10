@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**157 entries** · last updated 2026-12-07
+**163 entries** · last updated 2026-12-10
 
 ## Use it as a plugin
 
@@ -29,9 +29,15 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-09 | [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md) | `prompting` `agents` `long-running-agents` `science` `verification` `search` `compression` `claude` | Limits, a method and independent re-checks made a 5-hour agent run trustworthy |
+| 2026-12-08 | [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md) | `image-generation` `nano-banana` `gemini` `svg` `layers` `game-ui` `asset-pipeline` `design` `compression` | Layered, transparent and SVG output makes generated art usable as game assets |
+| 2026-12-07 | [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md) | `agent-workflow` `claude-code` `privacy` `telemetry` `settings` `tokens` `testing` | Check agent defaults that spend context or bundle full sessions |
+| 2026-12-07 | [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md) | `blender` `mcp` `skills` `3d` `animation` `motion-graphics` `remotion` `threejs` `asset-pipeline` `video` | Named Blender shot recipes an agent can run locally instead of paying for AI video |
+| 2026-12-06 | [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md) | `video` `motion-graphics` `skills` `maps` `voiceover` `camera` `marketing` `agent-workflow` | One sentence per camera move turns a script into an editable code-rendered video |
 | 2026-12-05 | [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md) | `game-dev` `game-feel` `prompting` `vocabulary` `rendering` `performance` `unity` `mobile` `multiplayer` `compression` | Named techniques (coyote time, HLOD, impostors) turn vague briefs into testable ones |
 | 2026-12-04 | [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md) | `video` `motion-graphics` `remotion` `blender` `mcp` `threejs` `skills` `open-source` `asset-pipeline` `marketing` | A code-driven trailer pipeline: scene, cutout, effects, polish, MP4 |
 | 2026-12-04 | [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md) | `ui` `ux` `design` `prompting` `vocabulary` `motion` `performance` `mobile` `game-ui` | Pair UI terms with their systems twins, like optimistic UI and idempotency |
+| 2026-12-04 | [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md) | `design` `skills` `ui` `style-guide` `motion` `game-ui` `agents` | Distil a reference into a style sheet an agent can apply to every UI task |
 | 2026-12-03 | [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md) | `agent-workflow` `skills` `evals` `memory` `agents-md` `prompting` `multi-agent` `automation` `context` | Briefs, memory, skills and pass/fail evals as a repeatable setup |
 | 2026-12-03 | [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md) | `claude-code` `hooks` `performance` `agent-tooling` `agent-workflow` `latency` `agents-md` `devops` | Time your hooks first; 251 ms to 4 ms per call in one setup |
 | 2026-12-03 | [A prompt that audits agent-facing docs, converts rules into checks, and ablation-tests what's left](entries/2026-12-03-agent-text-ablation-audit-prompt.md) | `agent-workflow` `agents-md` `evals` `linting` `testing` `skills` `context` `code-quality` `unity` | Prove which instruction text earns its context, delete the rest |
@@ -189,6 +195,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 ## By tag
 ### `claude-code`
+- [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
@@ -219,6 +226,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
 ### `claude`
+- [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 - [Playing any song with 64 clips of one person's voice, built with an AI coding model](entries/2026-11-17-voice-note-sampler-64-clips.md)
 - [Claude Meetings: an assistant that builds docs and whiteboards during the video call](entries/2026-11-12-claude-meetings-live-artifacts-in-calls.md)
@@ -239,6 +247,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude app: design/deck/doc work uses 50% less usage for two weeks](entries/2026-10-01-claude-design-usage-promo.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `marketing`
+- [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [A one-page summary of Nikita Bier's advice on making consumer apps go viral](entries/2026-11-18-nikita-bier-virality-one-pager.md)
 - [An SEO and AI-search (GEO) playbook distilled from 66 articles, 48 skills and 14 repos](entries/2026-11-10-seo-geo-playbook-from-66-articles.md)
@@ -254,6 +263,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 ### `mcp`
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [10 free repos for building 3D games with Claude Code](entries/2026-10-20-ten-repos-3d-games-claude-code.md)
 - [Epic's Unreal Engine skills plugin lets Claude Code drive a running Unreal Editor](entries/2026-10-20-epic-unreal-engine-claude-code-plugin.md)
@@ -268,6 +278,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 - [Blender Bench v1: frontier LLMs on 20 real Blender workflows](entries/2026-09-30-blender-bench-v1.md)
 ### `skills`
+- [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
+- [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md)
 - [A prompt that audits agent-facing docs, converts rules into checks, and ablation-tests what's left](entries/2026-12-03-agent-text-ablation-audit-prompt.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
@@ -293,6 +306,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
+- [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [20 open-source repos for cutting what an agent swarm burns in tokens](entries/2026-11-17-twenty-repos-to-cut-agent-token-costs.md)
 - [Claude Meetings: an assistant that builds docs and whiteboards during the video call](entries/2026-11-12-claude-meetings-live-artifacts-in-calls.md)
 - [Vercel's UI SDK: accessible behaviours as primitives, for agents to compose into components](entries/2026-11-12-vercel-ui-sdk-behaviors-for-agents.md)
@@ -358,6 +373,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Avoiding Apple rejections for 'spam/slop' apps](entries/2026-10-09-apple-app-review-slop-rejections.md)
 ### `blender`
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 - [Genex 0.1.10: an open-source desktop app for making games with any AI, now on Windows](entries/2026-10-19-genex-open-source-ai-game-maker.md)
@@ -408,6 +424,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Sound-design prompt for Opus/Fable motion design](entries/2026-10-09-opus-sound-design-prompt.md)
 - [Paradee: Kokoro TTS distilled to 8M params (9 MB)](entries/2026-10-07-paradee-8m-tts.md)
 ### `compression`
+- [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
+- [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
@@ -428,6 +446,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Leviathan: agents search huge databases in ~436 tokens](entries/2026-10-05-leviathan-agent-indexer.md)
 - [Matt Pocock: /retro your agent sessions to make the repo easier to navigate](entries/2026-10-02-retro-repo-navigability.md)
 ### `design`
+- [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
+- [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 - [unslop-ui: an agent skill that strips the "AI look" out of interface and chart copy](entries/2026-11-18-unslop-ui-skill.md)
 - [Skill Issue: agent skills ranked by what people actually use](entries/2026-10-19-skill-issue-ranked-agent-skills.md)
@@ -467,6 +487,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [FreeVideo: local video generation on 8GB VRAM](entries/2026-10-02-freevideo-local-video-gen.md)
 - [Pixel Match: local image-to-3D that keeps source pixels after retopo](entries/2026-09-30-pixel-match-image-to-3d.md)
 ### `motion-graphics`
+- [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [earshot v0.3: 201 code-made sound effects, timed to the exact frame](entries/2026-10-18-earshot-code-made-sound-effects.md)
 - [Sound-design prompt for Opus/Fable motion design](entries/2026-10-09-opus-sound-design-prompt.md)
@@ -479,6 +501,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [6 legal traps in AI-built apps (COPPA, GDPR fonts, CIPA, CAN-SPAM)](entries/2026-10-06-vibe-coded-app-legal-traps.md)
 - [What AI coding subscriptions are worth at API prices](entries/2026-10-01-subscription-vs-api-cost.md)
 ### `testing`
+- [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
 - [A prompt that audits agent-facing docs, converts rules into checks, and ablation-tests what's left](entries/2026-12-03-agent-text-ablation-audit-prompt.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 - [prune-tests: an agent skill that deletes tests guarding no real behaviour](entries/2026-11-17-prune-tests-skill.md)
@@ -493,6 +516,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [baguette: browser-based iOS simulators that agents can drive](entries/2026-10-08-baguette-ios-sim-agents.md)
 - [Evidence: agent-written unit/integration tests don't improve success](entries/2026-10-08-ai-written-tests-dont-help.md)
 ### `threejs`
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [10 free repos for building 3D games with Claude Code](entries/2026-10-20-ten-repos-3d-games-claude-code.md)
@@ -501,6 +525,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [475 Claude Opus 5.5 demo videos with prompts in one repo](entries/2026-10-03-475-opus-video-demos-repo.md)
 - [Opus 5.5 builds a Three.js night-city game with Blender + image-gen](entries/2026-10-02-opus-threejs-city-game.md)
 ### `ui`
+- [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 - [unslop-ui: an agent skill that strips the "AI look" out of interface and chart copy](entries/2026-11-18-unslop-ui-skill.md)
 - [Vercel's UI SDK: accessible behaviours as primitives, for agents to compose into components](entries/2026-11-12-vercel-ui-sdk-behaviors-for-agents.md)
@@ -511,6 +536,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Graphical: design visual languages and style components for coding agents](entries/2026-10-05-graphical-visual-language-tool.md)
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 ### `video`
+- [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [Scarlet: an open-source AI video editor driven by Claude Code or Codex](entries/2026-11-13-scarlet-open-source-ai-video-editor.md)
 - [10 open-source repos for an AI content pipeline](entries/2026-10-17-open-source-content-factory-repos.md)
@@ -518,6 +545,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Launch video from HTML + GSAP rendered by HyperFrames](entries/2026-10-08-hyperframes-launch-video.md)
 - [20 repos for agent-made motion design (claude-motion, HyperFrames, Remotion, GSAP)](entries/2026-10-08-20-motion-design-repos.md)
 ### `3d`
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 - [A small FPS built from scratch by one model in 8 hours for about $550](entries/2026-11-09-one-prompt-fps-fable-5-2-550-dollars.md)
@@ -535,6 +563,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `agent-workflow`
+- [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
+- [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
 - [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 - [A prompt that audits agent-facing docs, converts rules into checks, and ablation-tests what's left](entries/2026-12-03-agent-text-ablation-audit-prompt.md)
@@ -569,6 +599,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Solo developer's 50-agent stack: $545k MRR, 1,089 PRs in a week](entries/2026-10-13-solo-dev-50-agent-stack.md)
 - [Codex memory: swap the default memory models in config](entries/2026-10-13-codex-memory-model-upgrade.md)
 ### `asset-pipeline`
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
+- [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [A 24-model local AI pack: open LLMs, image, video, voice and music weights to keep on disk](entries/2026-11-14-local-open-model-archive-24-models.md)
 - [DeepSeek V4.1 Flash vs Opus 5.5 on a one-prompt 3D Bowser test: $0.15 vs $3.85](entries/2026-10-17-deepseek-flash-vs-opus-bowser-3d.md)
@@ -665,6 +697,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code replaces an ad-heavy Android TV launcher](entries/2026-10-17-claude-code-android-tv-launcher.md)
 - [Google Play lets you install private vibe-coded apps](entries/2026-10-13-google-play-private-vibe-coded-apps.md)
 ### `animation`
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [A Claude skill that turns an SVG into a 60 fps animation](entries/2026-10-22-svg-to-60fps-motion-skill.md)
 - [A 25-minute animated episode written entirely as code by Opus](entries/2026-10-16-claude-coded-anime-episode.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
@@ -831,6 +864,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `gaussian-splat`
 - [image-blaster: photo to explorable 3D world (repost of a May demo)](entries/2026-10-03-image-blaster-photo-to-3d-world.md)
 ### `gemini`
+- [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 - [Gemini 4 Argon builds a Subway Surfers-style flying runner](entries/2026-10-16-gemini-flying-roadster-runner.md)
 ### `google-play`
 - [Google Play lets you install private vibe-coded apps](entries/2026-10-13-google-play-private-vibe-coded-apps.md)
@@ -880,6 +914,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Localising app subscription prices by purchasing power, with an agent doing the tier maths](entries/2026-11-18-ppp-localized-app-store-pricing.md)
 - [How Block Blast! designs losses around ads](entries/2026-10-15-block-blast-ad-design-breakdown.md)
 ### `motion`
+- [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 - [10 resources for AI-assisted 3D and animated web design](entries/2026-10-18-web-3d-design-resource-list.md)
 ### `openai`
@@ -895,6 +930,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `plugin`
 - [Claude Code built-in plugin: You Should Know](entries/2026-10-02-claude-code-you-should-know-plugin.md)
 ### `privacy`
+- [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
 - [Six more legal checks before launching a vibe-coded app](entries/2026-11-15-six-launch-laws-vibe-coders-miss.md)
 - [A passwords.txt honeypot that cuts the network when anything reads it](entries/2026-11-15-passwords-txt-honeypot-exfiltration-killswitch.md)
 - [The "boring pages" an AI-built app still needs before launch](entries/2026-10-19-legal-pages-before-launch.md)
@@ -902,6 +938,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `promo`
 - [Claude app: design/deck/doc work uses 50% less usage for two weeks](entries/2026-10-01-claude-design-usage-promo.md)
 ### `prompting`
+- [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
@@ -1039,6 +1076,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `standards`
 - [Anthropic donates the Agent Skills standard to the Agentic AI Foundation](entries/2026-10-22-agent-skills-donated-to-aaif.md)
 ### `svg`
+- [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 - [A Claude skill that turns an SVG into a 60 fps animation](entries/2026-10-22-svg-to-60fps-motion-skill.md)
 ### `state-machines`
 - [Two codebase audit prompts: implicit state machines and unenforced invariants](entries/2026-11-07-audit-prompts-implicit-state-machines-invariants.md)
@@ -1075,6 +1113,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 ### `verification`
+- [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 - ["All Code Is Slop (Except Mine)": a recap of Lauren Tan's talk on agents merging thousands of PRs](entries/2026-11-17-all-code-is-slop-lauren-tan-talk-recap.md)
@@ -1082,6 +1121,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 ### `tokens`
+- [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 - [20 open-source repos for cutting what an agent swarm burns in tokens](entries/2026-11-17-twenty-repos-to-cut-agent-token-costs.md)
 ### `caching`
@@ -1111,6 +1151,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `learning`
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
 ### `style-guide`
+- [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [SKILL_ISSUES.md: PufferLib's hand-written refactoring and style guide, written for humans and LLMs](entries/2026-11-19-pufferlib-skill-issues-style-guide.md)
 ### `c`
 - [SKILL_ISSUES.md: PufferLib's hand-written refactoring and style guide, written for humans and LLMs](entries/2026-11-19-pufferlib-skill-issues-style-guide.md)
@@ -1121,6 +1162,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `copywriting`
 - [unslop-ui: an agent skill that strips the "AI look" out of interface and chart copy](entries/2026-11-18-unslop-ui-skill.md)
 ### `game-ui`
+- [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
+- [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 - [unslop-ui: an agent skill that strips the "AI look" out of interface and chart copy](entries/2026-11-18-unslop-ui-skill.md)
 ### `virality`
@@ -1147,6 +1190,29 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `ux`
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 ### `remotion`
+- [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 ### `latency`
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
+### `long-running-agents`
+- [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
+### `science`
+- [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
+### `search`
+- [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
+### `image-generation`
+- [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
+### `nano-banana`
+- [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
+### `layers`
+- [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
+### `telemetry`
+- [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
+### `settings`
+- [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
+### `maps`
+- [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
+### `voiceover`
+- [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
+### `camera`
+- [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
