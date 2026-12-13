@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**163 entries** · last updated 2026-12-10
+**168 entries** · last updated 2026-12-13
 
 ## Use it as a plugin
 
@@ -29,6 +29,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-11 | [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md) | `prompting` `refactoring` `code-quality` `gpt` `agents` `workflow` | Framing existing code as junior work invites deeper cleanups of agent code; pair it with checks |
+| 2026-12-10 | [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md) | `agents` `mcp` `skills` `internal-tools` `enterprise` `security` `testing` `verification` | One MCP server plus skills, identity pass-through and human-confirmed deletes let 30k agent-built apps ship safely |
+| 2026-12-10 | [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md) | `3d` `terrain` `nano-banana` `gemini` `shaders` `skills` `game-dev` `asset-pipeline` `compression` | Image models already map well to terrain; shader skills restyle a scene in minutes |
+| 2026-12-10 | [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md) | `game-dev` `mobile` `game-balance` `matchmaking` `reverse-engineering` `data-analysis` `telemetry` | Public match APIs expose bot-fill and balance problems; compare variants within skill bands |
+| 2026-12-09 | [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md) | `claude-code` `agents` `permissions` `mcp` `workflow` `long-running-agents` `security` | Allow-list specific tools so unattended agent runs finish without a blanket bypass |
 | 2026-12-09 | [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md) | `prompting` `agents` `long-running-agents` `science` `verification` `search` `compression` `claude` | Limits, a method and independent re-checks made a 5-hour agent run trustworthy |
 | 2026-12-08 | [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md) | `image-generation` `nano-banana` `gemini` `svg` `layers` `game-ui` `asset-pipeline` `design` `compression` | Layered, transparent and SVG output makes generated art usable as game assets |
 | 2026-12-07 | [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md) | `agent-workflow` `claude-code` `privacy` `telemetry` `settings` `tokens` `testing` | Check agent defaults that spend context or bundle full sessions |
@@ -195,6 +200,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 ## By tag
 ### `claude-code`
+- [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
@@ -263,6 +269,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 ### `mcp`
+- [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
+- [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [10 free repos for building 3D games with Claude Code](entries/2026-10-20-ten-repos-3d-games-claude-code.md)
@@ -278,6 +286,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 - [Blender Bench v1: frontier LLMs on 20 real Blender workflows](entries/2026-09-30-blender-bench-v1.md)
 ### `skills`
+- [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
+- [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
@@ -306,6 +316,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md)
+- [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
+- [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [20 open-source repos for cutting what an agent swarm burns in tokens](entries/2026-11-17-twenty-repos-to-cut-agent-token-costs.md)
@@ -330,6 +343,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [Graphical: design visual languages and style components for coding agents](entries/2026-10-05-graphical-visual-language-tool.md)
 ### `mobile`
+- [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 - [A one-page summary of Nikita Bier's advice on making consumer apps go viral](entries/2026-11-18-nikita-bier-virality-one-pager.md)
@@ -347,6 +361,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [Template 'matrix' shipping: reskinning app templates at scale (Chinese post)](entries/2026-10-01-template-matrix-shipping.md)
 ### `workflow`
+- [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md)
+- [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [Primitives → skills → feature loop against AI slop](entries/2026-10-08-primitives-skills-loop.md)
 - [A CLAUDE.md built from Boris Cherny's workflow tips](entries/2026-10-04-claude-md-best-practices.md)
 - [Boris Cherny's 28-min Claude Code talk (CLAUDE.md, memory, parallel sessions)](entries/2026-10-04-boris-cherny-claude-code-talk.md)
@@ -424,6 +440,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Sound-design prompt for Opus/Fable motion design](entries/2026-10-09-opus-sound-design-prompt.md)
 - [Paradee: Kokoro TTS distilled to 8M params (9 MB)](entries/2026-10-07-paradee-8m-tts.md)
 ### `compression`
+- [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 - [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
@@ -462,6 +479,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
 - [oh-my-mermaid: architecture diagrams from a codebase via Claude Code](entries/2026-10-08-oh-my-mermaid-architecture-diagrams.md)
 ### `game-dev`
+- [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
+- [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [A one-page summary of Nikita Bier's advice on making consumer apps go viral](entries/2026-11-18-nikita-bier-virality-one-pager.md)
@@ -501,6 +520,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [6 legal traps in AI-built apps (COPPA, GDPR fonts, CIPA, CAN-SPAM)](entries/2026-10-06-vibe-coded-app-legal-traps.md)
 - [What AI coding subscriptions are worth at API prices](entries/2026-10-01-subscription-vs-api-cost.md)
 ### `testing`
+- [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
 - [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
 - [A prompt that audits agent-facing docs, converts rules into checks, and ablation-tests what's left](entries/2026-12-03-agent-text-ablation-audit-prompt.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
@@ -545,6 +565,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Launch video from HTML + GSAP rendered by HyperFrames](entries/2026-10-08-hyperframes-launch-video.md)
 - [20 repos for agent-made motion design (claude-motion, HyperFrames, Remotion, GSAP)](entries/2026-10-08-20-motion-design-repos.md)
 ### `3d`
+- [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
@@ -599,6 +620,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Solo developer's 50-agent stack: $545k MRR, 1,089 PRs in a week](entries/2026-10-13-solo-dev-50-agent-stack.md)
 - [Codex memory: swap the default memory models in config](entries/2026-10-13-codex-memory-model-upgrade.md)
 ### `asset-pipeline`
+- [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
@@ -763,6 +785,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [X research skill + media download for video editing workflows](entries/2026-10-13-x-research-skill-video-workflows.md)
 - [Claude Code hands off X research to GrokBot via a webhook skill](entries/2026-10-11-claude-code-grokbot-handoff.md)
 ### `security`
+- [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
+- [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [A 25-point security brief to give a coding agent before shipping a vibe-coded app](entries/2026-11-17-pre-ship-security-brief-for-coding-agents.md)
 - [A passwords.txt honeypot that cuts the network when anything reads it](entries/2026-11-15-passwords-txt-honeypot-exfiltration-killswitch.md)
 - [Take your VPS off the public internet with Tailscale and Cloudflare Tunnel](entries/2026-10-23-vps-tailscale-cloudflare-tunnel.md)
@@ -816,6 +840,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `browser-games`
 - [Gemini 4 Argon builds a Subway Surfers-style flying runner](entries/2026-10-16-gemini-flying-roadster-runner.md)
 ### `code-quality`
+- [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md)
 - [A prompt that audits agent-facing docs, converts rules into checks, and ablation-tests what's left](entries/2026-12-03-agent-text-ablation-audit-prompt.md)
 - [SKILL_ISSUES.md: PufferLib's hand-written refactoring and style guide, written for humans and LLMs](entries/2026-11-19-pufferlib-skill-issues-style-guide.md)
 - [prune-tests: an agent skill that deletes tests guarding no real behaviour](entries/2026-11-17-prune-tests-skill.md)
@@ -864,6 +889,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `gaussian-splat`
 - [image-blaster: photo to explorable 3D world (repost of a May demo)](entries/2026-10-03-image-blaster-photo-to-3d-world.md)
 ### `gemini`
+- [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 - [Gemini 4 Argon builds a Subway Surfers-style flying runner](entries/2026-10-16-gemini-flying-roadster-runner.md)
 ### `google-play`
@@ -938,6 +964,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `promo`
 - [Claude app: design/deck/doc work uses 50% less usage for two weeks](entries/2026-10-01-claude-design-usage-promo.md)
 ### `prompting`
+- [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md)
 - [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
@@ -956,6 +983,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `scene-generation`
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
 ### `shaders`
+- [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [Concept art to playable 3D world via blockout + painted projection](entries/2026-10-17-concept-art-to-playable-3d.md)
 ### `source-control`
 - [Anthropic's Scion: source control rebuilt for agent-scale merges](entries/2026-10-13-scion-agent-scale-source-control.md)
@@ -1081,6 +1109,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `state-machines`
 - [Two codebase audit prompts: implicit state machines and unenforced invariants](entries/2026-11-07-audit-prompts-implicit-state-machines-invariants.md)
 ### `refactoring`
+- [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md)
 - [SKILL_ISSUES.md: PufferLib's hand-written refactoring and style guide, written for humans and LLMs](entries/2026-11-19-pufferlib-skill-issues-style-guide.md)
 - [prune-tests: an agent skill that deletes tests guarding no real behaviour](entries/2026-11-17-prune-tests-skill.md)
 - [Tell the model the codebase is its own: Anthropic's ownership tip for Fable 5.2](entries/2026-11-10-fable-5-2-ownership-prompt-codebase-is-yours.md)
@@ -1113,6 +1142,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 ### `verification`
+- [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
 - [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
@@ -1195,6 +1225,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `latency`
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 ### `long-running-agents`
+- [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 ### `science`
 - [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
@@ -1203,10 +1234,12 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `image-generation`
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 ### `nano-banana`
+- [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 ### `layers`
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 ### `telemetry`
+- [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md)
 - [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
 ### `settings`
 - [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
@@ -1216,3 +1249,21 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
 ### `camera`
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
+### `gpt`
+- [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md)
+### `internal-tools`
+- [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
+### `enterprise`
+- [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
+### `terrain`
+- [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
+### `game-balance`
+- [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md)
+### `matchmaking`
+- [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md)
+### `reverse-engineering`
+- [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md)
+### `data-analysis`
+- [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md)
+### `permissions`
+- [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
