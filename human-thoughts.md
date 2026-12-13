@@ -220,6 +220,21 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/PawelHuryn/status/2105703147184239042 · 2026-10-01 (UTC)  
 **Why it matters for builders:** Measure your own usage before picking plans; the cheapest option depends on task mix.
 
+### GPT-6.3 Astra: a top coder and 3D model, but a poor personal agent
+**Who:** Matt Shumer (@mattshumer_), former CEO of HyperWrite and investor in Etched, Spawn, Daytona and OpenRouter, per his X bio.  
+**Take:** After what he says was 450 billion tokens of testing in one week, he gives a split verdict on OpenAI's GPT-6.3 Astra. On the plus side: slightly smarter than Claude Fable 5.2, a phenomenal software engineer, the best model at 3D "by miles", the best communicator he has used, surprisingly fast on High thinking, good design taste, some of Claude's creativity (though Claude is still better), a persistent mode that works well for long-running tasks, and much-improved writing. On the minus side: surprisingly bad as a personal agent, forgetful with poor social judgement, prone to oversharing sensitive information, frequently losing sight of goals, simplifying problems instead of solving them, obsessing over unimportant details, lazy unless pushed hard, still a little "benchmaxxed", a much weaker video editor than Fable, and writing that often needs heavy editing. His recommended setup is Claude Opus 5.5 managing GPT-6.3 Astra workers. Replies ask how to wire up that manager-and-workers setup and what it cost, and one argues that running a model outside its native harness may hold it back.
+
+> **@mattshumer_:** I spent 450 BILLION TOKENS testing GPT-6.3 Astra (in one week!)
+>
+> **@mattshumer_:** The good: slightly smarter than Fable 5.2, phenomenal software engineer, best at 3D by miles, best communicator I’ve ever used ... persistent mode is great for long-running tasks
+>
+> **@mattshumer_:** The bad: surprisingly awful as a personal agent, forgetful, poor social judgment, overshares sensitive information, frequently loses sight of goals, often simplifies problems instead of solving them ... lazy unless pushed hard
+>
+> **@mattshumer_:** And the best way to use it: Opus 5.5 managing 6.3 workers
+
+**Post:** https://x.com/mattshumer_/status/2131577887836791036 · 2026-12-12 (UTC)  
+**Why it matters for builders:** For 3D and game code it is worth trialling as the worker model, ideally under a stronger planner that keeps goals in view; keep it away from tasks that touch sensitive data or need judgement about people.
+
 ## Growth and launch
 
 ### ChatGPT plugins are an early app-store moment
