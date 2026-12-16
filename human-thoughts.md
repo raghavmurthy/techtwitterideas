@@ -194,6 +194,21 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/poteto/status/2126754224843473374 · 2026-11-28 (UTC)  
 **Why it matters for builders:** Try one "delusional" pass on a real project, such as halving a build's size or turning past bug fixes into regression tests, with tests as the safety net, instead of only asking agents for incremental tweaks.
 
+### Spec first, then interactive mockups, then build piece by piece
+**Who:** Thariq (@trq212), at OpenAI, formerly on Claude Code at Anthropic, per his X bio.  
+**Take:** He describes what he thinks is the best way to build complex new projects with agents, as a sequence. First, write a detailed spec and ask the model to interview you. Second, make interactive HTML mockups covering the core flows and design, and iterate until they feel good. Third, give the agent that context, break the work down and build it piece by piece. Then iterate as needed, and if the work diverges too much, throw it out and start again with what has been learned. He adds that one-shotting from a spec, or worse from a prompt, is still bad and that he usually regrets it, even though models can do it. In replies he clarifies that by "spec" he means a thoughtful prompt, since high-entropy tasks require longer prompts, and that mockups and designs can themselves be a form of spec, especially for frontend work. He worries about agents doing things that were not asked for because the spec was unclear. On swarms and subagents he says using them to break down one specific task is not very useful because a main thread can do it, but splitting off separate threads of work can help, for example one planning session that then spins off child sessions to implement individual characters. He also says these practices should be built into the harness more. Replies add that interviewing helps surface edge cases, that getting flows right in HTML first may catch much of the scope creep, and that splitting into threads only works when each thread has its own check for done.
+
+> **@trq212:** one shotting from a spec (or even worse, a prompt) is still bad, and I usually regret it, even if the models can do it
+
+> **@trq212:** I think using subagents or swarms to breakdown a specific task is not super useful, a main thread can do it.
+
+> **@trq212:** But it can be useful to split off separate threads of work, eg you might have one planning session and then ask it to "spin off two child sessions to implement each of these characters"
+
+> **@trq212:** yeah I think I was not quite expecting this to pop off like it did, but I think I'm using the word spec here to be like "a thoughtful prompt, high entropy tasks require longer prompts"
+
+**Post:** https://x.com/trq212/status/2132202069406994826 · 2026-12-13 (UTC)  
+**Why it matters for builders:** For a new game or tool, an interviewed spec plus clickable HTML mockups gives agents clearer targets than a one-shot prompt, and parallel child sessions work best on genuinely separate pieces.
+
 ## Cost and tooling
 
 ### Agents can now out-build big rewrite teams
