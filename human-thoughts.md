@@ -89,6 +89,15 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/gregisenberg/status/2123906584531304944 · 2026-11-20 (UTC); second list https://x.com/gregisenberg/status/2124292261479321960 (2026-11-22)  
 **Why it matters for builders:** Several items point at small teams with AI tools: deep interactive worlds for a narrow superfan base, calm and focus products for overstimulated people, and safety layers for agents; they are opinions and pitches, not market data.
 
+### Most users won't build it themselves, and that is the moat
+**Who:** Craig Weiss (@craigweiss), founder of Rome AI (YC W22), engineer #20 at Scale AI, previously at Google, Meta, Snap, Lyft and NASA, per his X bio.  
+**Take:** He argues people underestimate how lazy everyone is, and that this is a product's moat: users could get the same result by opening ChatGPT or Claude and spending a few minutes thinking and tinkering, but a business is built on the fact that they won't. A reply pushes back that the moat is less the building and more everything after it that users won't do, and another asks how that works for an MCP server when users already live inside the chat apps.
+
+> **@craigweiss:** sure, your users could open chatgpt or claude and accomplish the same thing your product does with a little bit of thinking and a few minutes of tinkering. your entire business is predicated on the fact that they won't.
+
+**Post:** https://x.com/craigweiss/status/2132605251106832387 · 2026-12-14 (UTC)  
+**Why it matters for builders:** "A chatbot could do this" is not a reason to drop an idea; what users pay for is not having to set it up, prompt it and keep it running themselves.
+
 ## Agent workflow
 
 ### Make your repo easier for agents to navigate

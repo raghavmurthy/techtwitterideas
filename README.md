@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**175 entries** · last updated 2026-12-16
+**176 entries** · last updated 2026-12-16
 
 ## Use it as a plugin
 
@@ -29,6 +29,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-15 | [Talos Engine: a Rust game engine designed around how coding agents build games](entries/2026-12-15-talos-engine-rust-game-engine-for-agents.md) | `game-dev` `game-engine` `agents` `rust` `multiplayer` `testing` `verification` `rendering` | Deterministic replays, sub-second rebuilds and an inspection layer let agents test games themselves |
 | 2026-12-15 | [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md) | `browser-games` `game-dev` `glsl` `shaders` `webgl` `open-source` `mobile` `3d` `rendering` `gpt` | Open-source browser racer with custom engine and GLSL; check mobile frame times and bundle size |
 | 2026-12-14 | [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md) | `agent-workflow` `agents-md` `verification` `linting` `ci` `static-analysis` `code-quality` `prompting` `coding-agents` `testing` | Push recurring agent rules into APIs, linters and CI; verify the audit's own citations |
 | 2026-12-13 | [Jane Street's Socratic tutor skill with Gemini: learning by being questioned one step at a time](entries/2026-12-13-jane-street-socratic-tutor-skill-gemini.md) | `skills` `learning` `gemini` `agents` `workflow` | A question-driven tutor skill exposes shaky understanding; best with some prior familiarity |
@@ -325,6 +326,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [Talos Engine: a Rust game engine designed around how coding agents build games](entries/2026-12-15-talos-engine-rust-game-engine-for-agents.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [Jane Street's Socratic tutor skill with Gemini: learning by being questioned one step at a time](entries/2026-12-13-jane-street-socratic-tutor-skill-gemini.md)
@@ -499,6 +501,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
 - [oh-my-mermaid: architecture diagrams from a codebase via Claude Code](entries/2026-10-08-oh-my-mermaid-architecture-diagrams.md)
 ### `game-dev`
+- [Talos Engine: a Rust game engine designed around how coding agents build games](entries/2026-12-15-talos-engine-rust-game-engine-for-agents.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
@@ -543,6 +546,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [6 legal traps in AI-built apps (COPPA, GDPR fonts, CIPA, CAN-SPAM)](entries/2026-10-06-vibe-coded-app-legal-traps.md)
 - [What AI coding subscriptions are worth at API prices](entries/2026-10-01-subscription-vs-api-cost.md)
 ### `testing`
+- [Talos Engine: a Rust game engine designed around how coding agents build games](entries/2026-12-15-talos-engine-rust-game-engine-for-agents.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
@@ -1198,6 +1202,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 ### `verification`
+- [Talos Engine: a Rust game engine designed around how coding agents build games](entries/2026-12-15-talos-engine-rust-game-engine-for-agents.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
@@ -1275,9 +1280,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 ### `rendering`
+- [Talos Engine: a Rust game engine designed around how coding agents build games](entries/2026-12-15-talos-engine-rust-game-engine-for-agents.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 ### `multiplayer`
+- [Talos Engine: a Rust game engine designed around how coding agents build games](entries/2026-12-15-talos-engine-rust-game-engine-for-agents.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 ### `ux`
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
@@ -1342,3 +1349,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 ### `webgl`
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
+### `game-engine`
+- [Talos Engine: a Rust game engine designed around how coding agents build games](entries/2026-12-15-talos-engine-rust-game-engine-for-agents.md)
+### `rust`
+- [Talos Engine: a Rust game engine designed around how coding agents build games](entries/2026-12-15-talos-engine-rust-game-engine-for-agents.md)
