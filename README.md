@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**175 entries** · last updated 2026-12-16
+**180 entries** · last updated 2026-12-18
 
 ## Use it as a plugin
 
@@ -29,6 +29,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-17 | [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md) | `claude-code` `claude` `agent-workflow` `claude-md` `security` `sandbox` `hooks` `ci` `verification` `long-running-agents` | Long unattended sessions need deny rules, sandboxes, hooks and CI instead of prompt instructions |
+| 2026-12-17 | [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md) | `game-dev` `skills` `codex` `claude-code` `game-feel` `performance` `playtesting` `open-source` | An audit skill plus specialist skills turn game-dev lessons into reviewable agent checks |
+| 2026-12-17 | [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md) | `codex` `gpt` `skills` `agents-md` `agent-workflow` `long-running-agents` `verification` `cost` `security` | A third-party Codex setup pack; read the installer and skills first, and measure any claimed savings |
+| 2026-12-17 | [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md) | `nano-banana` `gemini` `game-dev` `asset-pipeline` `2d` `pixel-art` `3d` `skills` `subscriptions` | Structured sheets, layers and map sets make image generation an engine-ready asset pipeline |
+| 2026-12-16 | [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md) | `skills` `claude` `design` `ui` `web-design` `landing-page` `motion` `marketing` | Reference designs plus taste constraints lift agent-built pages; watch mobile weight and licensing |
 | 2026-12-15 | [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md) | `browser-games` `game-dev` `glsl` `shaders` `webgl` `open-source` `mobile` `3d` `rendering` `gpt` | Open-source browser racer with custom engine and GLSL; check mobile frame times and bundle size |
 | 2026-12-14 | [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md) | `agent-workflow` `agents-md` `verification` `linting` `ci` `static-analysis` `code-quality` `prompting` `coding-agents` `testing` | Push recurring agent rules into APIs, linters and CI; verify the audit's own citations |
 | 2026-12-13 | [Jane Street's Socratic tutor skill with Gemini: learning by being questioned one step at a time](entries/2026-12-13-jane-street-socratic-tutor-skill-gemini.md) | `skills` `learning` `gemini` `agents` `workflow` | A question-driven tutor skill exposes shaky understanding; best with some prior familiarity |
@@ -207,6 +212,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 ## By tag
 ### `claude-code`
+- [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [Claude Code drafts feedback reports about its own mistakes, on by default](entries/2026-12-07-claude-code-self-drafted-feedback-reports.md)
@@ -240,6 +247,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
 ### `claude`
+- [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
 - [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 - [Playing any song with 64 clips of one person's voice, built with an AI coding model](entries/2026-11-17-voice-note-sampler-64-clips.md)
@@ -261,6 +270,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude app: design/deck/doc work uses 50% less usage for two weeks](entries/2026-10-01-claude-design-usage-promo.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `marketing`
+- [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [A one-page summary of Nikita Bier's advice on making consumer apps go viral](entries/2026-11-18-nikita-bier-virality-one-pager.md)
@@ -294,6 +304,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 - [Blender Bench v1: frontier LLMs on 20 real Blender workflows](entries/2026-09-30-blender-bench-v1.md)
 ### `skills`
+- [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
+- [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
+- [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
+- [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [Jane Street's Socratic tutor skill with Gemini: learning by being questioned one step at a time](entries/2026-12-13-jane-street-socratic-tutor-skill-gemini.md)
 - [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
 - [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
@@ -440,6 +454,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Paradee: Kokoro TTS distilled to 8M params (9 MB)](entries/2026-10-07-paradee-8m-tts.md)
 - [Decision models on-device in llama.cpp (Kev-4B GGUF)](entries/2026-10-02-kev-4b-llamacpp.md)
 ### `agents-md`
+- [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
@@ -483,6 +498,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Leviathan: agents search huge databases in ~436 tokens](entries/2026-10-05-leviathan-agent-indexer.md)
 - [Matt Pocock: /retro your agent sessions to make the repo easier to navigate](entries/2026-10-02-retro-repo-navigability.md)
 ### `design`
+- [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
@@ -499,6 +515,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
 - [oh-my-mermaid: architecture diagrams from a codebase via Claude Code](entries/2026-10-08-oh-my-mermaid-architecture-diagrams.md)
 ### `game-dev`
+- [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
+- [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
@@ -538,6 +556,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [20 repos for agent-made motion design (claude-motion, HyperFrames, Remotion, GSAP)](entries/2026-10-08-20-motion-design-repos.md)
 - [475 Claude Opus 5.5 demo videos with prompts in one repo](entries/2026-10-03-475-opus-video-demos-repo.md)
 ### `subscriptions`
+- [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Checklist for fast App Store approval](entries/2026-10-18-apple-fast-approval-checklist.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 - [6 legal traps in AI-built apps (COPPA, GDPR fonts, CIPA, CAN-SPAM)](entries/2026-10-06-vibe-coded-app-legal-traps.md)
@@ -570,6 +589,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [475 Claude Opus 5.5 demo videos with prompts in one repo](entries/2026-10-03-475-opus-video-demos-repo.md)
 - [Opus 5.5 builds a Three.js night-city game with Blender + image-gen](entries/2026-10-02-opus-threejs-city-game.md)
 ### `ui`
+- [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 - [unslop-ui: an agent skill that strips the "AI look" out of interface and chart copy](entries/2026-11-18-unslop-ui-skill.md)
@@ -591,6 +611,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Launch video from HTML + GSAP rendered by HyperFrames](entries/2026-10-08-hyperframes-launch-video.md)
 - [20 repos for agent-made motion design (claude-motion, HyperFrames, Remotion, GSAP)](entries/2026-10-08-20-motion-design-repos.md)
 ### `3d`
+- [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
@@ -613,6 +634,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `agent-workflow`
+- [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
@@ -651,6 +674,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Solo developer's 50-agent stack: $545k MRR, 1,089 PRs in a week](entries/2026-10-13-solo-dev-50-agent-stack.md)
 - [Codex memory: swap the default memory models in config](entries/2026-10-13-codex-memory-model-upgrade.md)
 ### `asset-pipeline`
+- [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
@@ -674,6 +698,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [20 speed fixes for vibe-coded apps](entries/2026-10-12-speedmaxxing-vibe-coded-apps.md)
 - [20-item pre-launch prompt for vibe-coded apps](entries/2026-10-09-pre-launch-20-checks.md)
 ### `codex`
+- [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
+- [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [Scarlet: an open-source AI video editor driven by Claude Code or Codex](entries/2026-11-13-scarlet-open-source-ai-video-editor.md)
@@ -684,6 +710,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Codex usage resets can only be used near the limit](entries/2026-10-04-codex-reset-caveat.md)
 - [AGENTS.md that stops agents over-engineering](entries/2026-10-04-agents-md-simplest-code.md)
 ### `cost`
+- [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
@@ -706,6 +733,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `open-source`
+- [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
@@ -771,11 +799,13 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Build ChatGPT plugins: point Codex at openai/mcp-extensions](entries/2026-10-08-openai-mcp-extensions-chatgpt-plugins.md)
 - [ChatGPT plugin that vectorizes logos in chat](entries/2026-10-01-chatgpt-logo-vectorize-plugin.md)
 ### `ci`
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 - [Solo developer's 50-agent stack: $545k MRR, 1,089 PRs in a week](entries/2026-10-13-solo-dev-50-agent-stack.md)
 - [Anthropic's Scion: source control rebuilt for agent-scale merges](entries/2026-10-13-scion-agent-scale-source-control.md)
 ### `claude-md`
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [A CLAUDE.md built from Boris Cherny's workflow tips](entries/2026-10-04-claude-md-best-practices.md)
 - [Boris Cherny's 28-min Claude Code talk (CLAUDE.md, memory, parallel sessions)](entries/2026-10-04-boris-cherny-claude-code-talk.md)
 ### `coding-agents`
@@ -808,6 +838,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Cloudflare drops 'clef' on Hugging Face (Apache 2.0)](entries/2026-10-01-cloudflare-clef-hf.md)
 - [Ideogram 4.5: multi-turn image editing without artifact build-up](entries/2026-09-30-ideogram-4-5-precise-edit.md)
 ### `performance`
+- [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
@@ -827,6 +858,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [X research skill + media download for video editing workflows](entries/2026-10-13-x-research-skill-video-workflows.md)
 - [Claude Code hands off X research to GrokBot via a webhook skill](entries/2026-10-11-claude-code-grokbot-handoff.md)
 ### `security`
+- [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
 - [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [A 25-point security brief to give a coding agent before shipping a vibe-coded app](entries/2026-11-17-pre-ship-security-brief-for-coding-agents.md)
@@ -935,6 +968,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `gaussian-splat`
 - [image-blaster: photo to explorable 3D world (repost of a May demo)](entries/2026-10-03-image-blaster-photo-to-3d-world.md)
 ### `gemini`
+- [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [Jane Street's Socratic tutor skill with Gemini: learning by being questioned one step at a time](entries/2026-12-13-jane-street-socratic-tutor-skill-gemini.md)
 - [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
@@ -956,6 +990,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `indexing`
 - [Submit sitemaps to Bing Webmaster Tools and IndexNow](entries/2026-10-11-bing-indexnow-sitemap.md)
 ### `landing-page`
+- [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [Ask: a dataset of 1-10k beautiful landing pages](entries/2026-10-05-landing-page-dataset-ask.md)
 ### `legal`
 - [Six more legal checks before launching a vibe-coded app](entries/2026-11-15-six-launch-laws-vibe-coders-miss.md)
@@ -988,6 +1023,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Localising app subscription prices by purchasing power, with an agent doing the tier maths](entries/2026-11-18-ppp-localized-app-store-pricing.md)
 - [How Block Blast! designs losses around ads](entries/2026-10-15-block-blast-ad-design-breakdown.md)
 ### `motion`
+- [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 - [10 resources for AI-assisted 3D and animated web design](entries/2026-10-18-web-3d-design-resource-list.md)
@@ -1030,6 +1066,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `retrieval`
 - [Leviathan: agents search huge databases in ~436 tokens](entries/2026-10-05-leviathan-agent-indexer.md)
 ### `sandbox`
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [Railway free Linux VMs with Claude Code/Codex preinstalled](entries/2026-10-10-railway-free-agent-vms.md)
 ### `scene-generation`
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
@@ -1084,6 +1121,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [The full SEO checklist, written as a joke fix-it prompt for vibe-coded sites](entries/2026-10-30-vibe-coded-site-seo-checklist.md)
 - [Have subagents audit 20 web performance issues](entries/2026-10-13-perf-audit-subagents.md)
 ### `web-design`
+- [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [10 resources for AI-assisted 3D and animated web design](entries/2026-10-18-web-3d-design-resource-list.md)
 ### `workstation`
 - ['I may have vibe coded the best thing ever' (video only)](entries/2026-10-03-armand-vibe-coded-setup.md)
@@ -1198,6 +1236,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 ### `verification`
+- [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
@@ -1206,6 +1246,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 - ["All Code Is Slop (Except Mine)": a recap of Lauren Tan's talk on agents merging thousands of PRs](entries/2026-11-17-all-code-is-slop-lauren-tan-talk-recap.md)
 ### `hooks`
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 ### `tokens`
@@ -1265,10 +1306,12 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `diffusion`
 - [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 ### `pixel-art`
+- [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 ### `training`
 - [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 ### `game-feel`
+- [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 ### `vocabulary`
@@ -1287,6 +1330,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `latency`
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 ### `long-running-agents`
+- [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
+- [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
@@ -1298,6 +1343,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 ### `nano-banana`
+- [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
@@ -1315,6 +1361,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `camera`
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
 ### `gpt`
+- [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 - [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md)
@@ -1342,3 +1389,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 ### `webgl`
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
+### `playtesting`
+- [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
+### `2d`
+- [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
