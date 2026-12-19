@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**180 entries** · last updated 2026-12-18
+**191 entries** · last updated 2026-12-19
 
 ## Use it as a plugin
 
@@ -33,9 +33,20 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 | 2026-12-17 | [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md) | `game-dev` `skills` `codex` `claude-code` `game-feel` `performance` `playtesting` `open-source` | An audit skill plus specialist skills turn game-dev lessons into reviewable agent checks |
 | 2026-12-17 | [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md) | `codex` `gpt` `skills` `agents-md` `agent-workflow` `long-running-agents` `verification` `cost` `security` | A third-party Codex setup pack; read the installer and skills first, and measure any claimed savings |
 | 2026-12-17 | [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md) | `nano-banana` `gemini` `game-dev` `asset-pipeline` `2d` `pixel-art` `3d` `skills` `subscriptions` | Structured sheets, layers and map sets make image generation an engine-ready asset pipeline |
+| 2026-12-17 | [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md) | `facial-animation` `3d-heads` `blendshapes` `motion-capture` `google` `open-source` `characters` `3d` | Apache 2.0 head model plus video fitting and 68 OpenXR blendshapes for facial capture |
+| 2026-12-17 | [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md) | `vfx` `shaders` `glsl` `threejs` `video-generation` `game-dev` `agent-workflow` `open-source` | Approve a VFX look with fast video iterations, then rebuild it as editable real-time shaders |
+| 2026-12-17 | [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md) | `skills` `design` `ui` `copywriting` `frontend` `agent-workflow` `open-source` | Pin design-skill versions; local browser checks at narrow widths turn taste into concrete failures |
+| 2026-12-17 | [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md) | `cloud-gpu` `blender` `unreal` `mcp` `agents` `rendering` `3d-assets` `3d` | Remote GPUs for agent-run Blender and Unreal; check editable output, persistence and cost |
+| 2026-12-17 | [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md) | `rive` `game-dev` `multiplayer` `agents` `procedural-audio` `3d` `cli` | Agent-built multiplayer game came from sustained creative direction, not one prompt |
+| 2026-12-17 | [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md) | `blender` `blender-mcp` `rigging` `mesh-repair` `animation` `claude-code` `agents` `3d` | Mesh repair, rigging and retargeting tools grouped by job for agent-built Blender characters |
 | 2026-12-16 | [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md) | `skills` `claude` `design` `ui` `web-design` `landing-page` `motion` `marketing` | Reference designs plus taste constraints lift agent-built pages; watch mobile weight and licensing |
+| 2026-12-16 | [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md) | `pbr` `materials` `textures` `comfyui` `open-weights` `blender` `game-dev` `3d` | Local, commercially usable PBR maps from one texture, with seamless tiling nodes |
+| 2026-12-16 | [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md) | `characters` `humans` `threejs` `cloth` `hair` `browser` `open-source` `mcp` `game-dev` | Open MIT character editor for body, face, hair and cloth; check engine export quality |
+| 2026-12-16 | [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md) | `water` `ocean` `shaders` `unreal` `blender` `threejs` `game-dev` `open-source` | One ocean look across three renderers; check license and mobile performance |
 | 2026-12-15 | [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md) | `browser-games` `game-dev` `glsl` `shaders` `webgl` `open-source` `mobile` `3d` `rendering` `gpt` | Open-source browser racer with custom engine and GLSL; check mobile frame times and bundle size |
+| 2026-12-15 | [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md) | `blender` `benchmark` `model-comparison` `gpt` `claude` `gemini` `3d` `characters` | Viral model comparisons need wireframes and repeat runs before they count as evidence |
 | 2026-12-14 | [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md) | `agent-workflow` `agents-md` `verification` `linting` `ci` `static-analysis` `code-quality` `prompting` `coding-agents` `testing` | Push recurring agent rules into APIs, linters and CI; verify the audit's own citations |
+| 2026-12-14 | [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md) | `blender` `openstreetmap` `procedural-city` `python` `codex` `video` `3d` `open-source` | Open map data plus approval gates for agent-made Blender city intros |
 | 2026-12-13 | [Jane Street's Socratic tutor skill with Gemini: learning by being questioned one step at a time](entries/2026-12-13-jane-street-socratic-tutor-skill-gemini.md) | `skills` `learning` `gemini` `agents` `workflow` | A question-driven tutor skill exposes shaky understanding; best with some prior familiarity |
 | 2026-12-12 | [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md) | `gpt` `openai` `codex` `video` `audio` `blender` `webgpu` `long-running-agents` `3d` `agent-workflow` | Launch videos were made with code; video understanding is a tool and Persistent mode budgets time |
 | 2026-12-12 | [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md) | `game-dev` `prompting` `agents` `multi-agent` `testing` `verification` `game-design` `game-feel` `unity` `cost` | Headless bot swarms, invariants and property tests harden agent-built games; parallel runs multiply context cost |
@@ -212,6 +223,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 ## By tag
 ### `claude-code`
+- [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
 - [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
@@ -247,6 +259,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
 ### `claude`
+- [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [The short prompt behind a dwarf planet candidate found by Claude in public telescope data](entries/2026-12-09-dwarf-planet-prompt-claude-public-data.md)
@@ -287,6 +300,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 ### `mcp`
+- [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
+- [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
 - [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
 - [Claude Code: allow a tool once for all projects, and the cases where Auto mode still asks](entries/2026-12-09-claude-code-allow-tool-all-projects.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
@@ -304,6 +319,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 - [Blender Bench v1: frontier LLMs on 20 real Blender workflows](entries/2026-09-30-blender-bench-v1.md)
 ### `skills`
+- [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
@@ -339,6 +355,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
+- [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
+- [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [Jane Street's Socratic tutor skill with Gemini: learning by being questioned one step at a time](entries/2026-12-13-jane-street-socratic-tutor-skill-gemini.md)
@@ -419,6 +438,12 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Avoiding Apple rejections for 'spam/slop' apps](entries/2026-10-09-apple-app-review-slop-rejections.md)
 ### `blender`
+- [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
+- [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
+- [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
+- [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
+- [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
+- [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
@@ -498,6 +523,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Leviathan: agents search huge databases in ~436 tokens](entries/2026-10-05-leviathan-agent-indexer.md)
 - [Matt Pocock: /retro your agent sessions to make the repo easier to navigate](entries/2026-10-02-retro-repo-navigability.md)
 ### `design`
+- [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
@@ -515,6 +541,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
 - [oh-my-mermaid: architecture diagrams from a codebase via Claude Code](entries/2026-10-08-oh-my-mermaid-architecture-diagrams.md)
 ### `game-dev`
+- [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
+- [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
+- [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
+- [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
+- [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 - [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
@@ -580,6 +611,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [baguette: browser-based iOS simulators that agents can drive](entries/2026-10-08-baguette-ios-sim-agents.md)
 - [Evidence: agent-written unit/integration tests don't improve success](entries/2026-10-08-ai-written-tests-dont-help.md)
 ### `threejs`
+- [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
+- [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
+- [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [16 open-source repos for making agent-built videos look less like AI](entries/2026-12-04-sixteen-repos-ai-video-pipeline.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
@@ -589,6 +623,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [475 Claude Opus 5.5 demo videos with prompts in one repo](entries/2026-10-03-475-opus-video-demos-repo.md)
 - [Opus 5.5 builds a Three.js night-city game with Blender + image-gen](entries/2026-10-02-opus-threejs-city-game.md)
 ### `ui`
+- [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
@@ -601,6 +636,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Graphical: design visual languages and style components for coding agents](entries/2026-10-05-graphical-visual-language-tool.md)
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 ### `video`
+- [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
@@ -611,6 +647,13 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Launch video from HTML + GSAP rendered by HyperFrames](entries/2026-10-08-hyperframes-launch-video.md)
 - [20 repos for agent-made motion design (claude-motion, HyperFrames, Remotion, GSAP)](entries/2026-10-08-20-motion-design-repos.md)
 ### `3d`
+- [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
+- [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
+- [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
+- [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
+- [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
+- [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
+- [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
 - [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
@@ -634,6 +677,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `agent-workflow`
+- [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
+- [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
@@ -698,6 +743,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [20 speed fixes for vibe-coded apps](entries/2026-10-12-speedmaxxing-vibe-coded-apps.md)
 - [20-item pre-launch prompt for vibe-coded apps](entries/2026-10-09-pre-launch-20-checks.md)
 ### `codex`
+- [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
@@ -733,6 +779,12 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `open-source`
+- [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
+- [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
+- [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
+- [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
+- [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
+- [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
 - [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
@@ -787,11 +839,13 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code replaces an ad-heavy Android TV launcher](entries/2026-10-17-claude-code-android-tv-launcher.md)
 - [Google Play lets you install private vibe-coded apps](entries/2026-10-13-google-play-private-vibe-coded-apps.md)
 ### `animation`
+- [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [A Claude skill that turns an SVG into a 60 fps animation](entries/2026-10-22-svg-to-60fps-motion-skill.md)
 - [A 25-minute animated episode written entirely as code by Opus](entries/2026-10-16-claude-coded-anime-episode.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
 ### `browser`
+- [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
 - [open-browser-use: agents drive your real, logged-in Chrome over MCP](entries/2026-10-13-open-browser-use-logged-in-chrome.md)
 - [ruNNtime: porting new models to the browser with Claude](entries/2026-10-07-ruNNtime-browser-models.md)
 - [Termium: Chromium inside the terminal (OSS, MIT)](entries/2026-09-30-termium-chromium-in-terminal.md)
@@ -834,6 +888,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [10 open-source repos for voice, music and SFX](entries/2026-10-10-10-open-source-audio-repos.md)
 - ['I may have vibe coded the best thing ever' (video only)](entries/2026-10-03-armand-vibe-coded-setup.md)
 ### `open-weights`
+- [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
 - [A 24-model local AI pack: open LLMs, image, video, voice and music weights to keep on disk](entries/2026-11-14-local-open-model-archive-24-models.md)
 - [Cloudflare drops 'clef' on Hugging Face (Apache 2.0)](entries/2026-10-01-cloudflare-clef-hf.md)
 - [Ideogram 4.5: multi-turn image editing without artifact build-up](entries/2026-09-30-ideogram-4-5-precise-edit.md)
@@ -910,6 +965,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `aso`
 - [An indie developer's ranking of mobile app marketing channels](entries/2026-10-13-mobile-app-marketing-channels.md)
 ### `benchmark`
+- [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
 - [Blender Bench v1: frontier LLMs on 20 real Blender workflows](entries/2026-09-30-blender-bench-v1.md)
 ### `branding`
 - [ChatGPT plugin that vectorizes logos in chat](entries/2026-10-01-chatgpt-logo-vectorize-plugin.md)
@@ -934,6 +990,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `coding`
 - [Qwen3.5 9B distilled from Kimi k3 (GGUF)](entries/2026-10-08-qwen3-5-9b-kimi-distill.md)
 ### `comfyui`
+- [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
 - [FreeVideo: local video generation on 8GB VRAM](entries/2026-10-02-freevideo-local-video-gen.md)
 ### `comparison`
 - [Coding agent harness tier list ('Very important discussion')](entries/2026-10-04-coding-agent-tier-list.md)
@@ -968,6 +1025,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `gaussian-splat`
 - [image-blaster: photo to explorable 3D world (repost of a May demo)](entries/2026-10-03-image-blaster-photo-to-3d-world.md)
 ### `gemini`
+- [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
 - [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [Jane Street's Socratic tutor skill with Gemini: learning by being questioned one step at a time](entries/2026-12-13-jane-street-socratic-tutor-skill-gemini.md)
@@ -1071,6 +1129,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `scene-generation`
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
 ### `shaders`
+- [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
+- [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 - [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
 - [Concept art to playable 3D world via blockout + painted projection](entries/2026-10-17-concept-art-to-playable-3d.md)
@@ -1137,8 +1197,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Playing any song with 64 clips of one person's voice, built with an AI coding model](entries/2026-11-17-voice-note-sampler-64-clips.md)
 - [earshot v0.3: 201 code-made sound effects, timed to the exact frame](entries/2026-10-18-earshot-code-made-sound-effects.md)
 ### `cli`
+- [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
 - [CLI-Anything: wrap desktop apps like Blender and GIMP as CLIs agents can drive](entries/2026-10-15-cli-anything-desktop-apps-for-agents.md)
 ### `unreal`
+- [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
+- [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
 - [Epic's Unreal Engine skills plugin lets Claude Code drive a running Unreal Editor](entries/2026-10-20-epic-unreal-engine-claude-code-plugin.md)
 ### `godot`
 - [10 free repos for building 3D games with Claude Code](entries/2026-10-20-ten-repos-3d-games-claude-code.md)
@@ -1290,6 +1353,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `reinforcement-learning`
 - [SKILL_ISSUES.md: PufferLib's hand-written refactoring and style guide, written for humans and LLMs](entries/2026-11-19-pufferlib-skill-issues-style-guide.md)
 ### `copywriting`
+- [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
 - [unslop-ui: an agent skill that strips the "AI look" out of interface and chart copy](entries/2026-11-18-unslop-ui-skill.md)
 ### `game-ui`
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
@@ -1318,9 +1382,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 ### `rendering`
+- [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 ### `multiplayer`
+- [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 ### `ux`
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
@@ -1361,6 +1427,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `camera`
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
 ### `gpt`
+- [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
@@ -1384,6 +1451,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `compaction`
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 ### `glsl`
+- [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 ### `texturing`
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
@@ -1393,3 +1461,61 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 ### `2d`
 - [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
+### `3d-assets`
+- [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
+### `3d-heads`
+- [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
+### `blender-mcp`
+- [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
+### `blendshapes`
+- [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
+### `characters`
+- [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
+- [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
+- [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
+### `cloth`
+- [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
+### `cloud-gpu`
+- [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
+### `facial-animation`
+- [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
+### `frontend`
+- [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
+### `google`
+- [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
+### `hair`
+- [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
+### `humans`
+- [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
+### `materials`
+- [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
+### `mesh-repair`
+- [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
+### `model-comparison`
+- [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
+### `motion-capture`
+- [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
+### `ocean`
+- [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
+### `openstreetmap`
+- [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
+### `pbr`
+- [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
+### `procedural-audio`
+- [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
+### `procedural-city`
+- [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
+### `python`
+- [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
+### `rigging`
+- [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
+### `rive`
+- [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
+### `textures`
+- [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
+### `vfx`
+- [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
+### `video-generation`
+- [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
+### `water`
+- [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
