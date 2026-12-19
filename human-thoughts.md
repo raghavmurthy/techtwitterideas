@@ -209,6 +209,17 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/trq212/status/2132202069406994826 · 2026-12-13 (UTC)  
 **Why it matters for builders:** For a new game or tool, an interviewed spec plus clickable HTML mockups gives agents clearer targets than a one-shot prompt, and parallel child sessions work best on genuinely separate pieces.
 
+### Software creative studios instead of software factories
+**Who:** Nick Dobos (@NickADobos), prompt engineer at The Browser Company, former iOS developer at Twitter, indie developer at Mind Goblin Studio, per his X bio.  
+**Take:** Quoting a post by @georgedjnj about shifting focus from having an agent do creative work to having an agent create an environment where the person does nothing but creative work, Dobos argues against building "software factories" and for building "software creative studios". When asked to elaborate, he says factories and creative studios are different things that function differently and produce different things. He describes factories as soul-sucking mass production lines that produce copies, asks whether anyone wants their thoughts to become those of a factory around the clock, and says creative studios make fun, bespoke, high-craft things. When someone asked for tips on building a creative studio, he answered that asking someone else how to do your creative process is odd and suggested exploring instead. The thread does not spell out concrete practices, so the take is a framing rather than a method. A reply argues for building both: good ideas from the studio get industrialized in the factory.
+
+> **@NickADobos:** Stop building software factories you dummies. Start building software creative studios
+
+> **@NickADobos:** Do you want to work in a factory? Factories are soul sucking mass production lines, which produce copies. Do you want your thoughts becoming that of a factory 24/7? Creative studios make fun bespoke artistic high craft things.
+
+**Post:** https://x.com/NickADobos/status/2133749861615124745 · 2026-12-18 (UTC)  
+**Why it matters for builders:** As agents make it cheap to mass-produce code and content, the distinguishing question becomes whether the process protects craft and taste, which matters for games and creative tools where sameness is easy to spot.
+
 ## Cost and tooling
 
 ### Agents can now out-build big rewrite teams
