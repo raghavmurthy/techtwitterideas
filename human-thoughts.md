@@ -89,6 +89,21 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/gregisenberg/status/2123906584531304944 · 2026-11-20 (UTC); second list https://x.com/gregisenberg/status/2124292261479321960 (2026-11-22)  
 **Why it matters for builders:** Several items point at small teams with AI tools: deep interactive worlds for a narrow superfan base, calm and focus products for overstimulated people, and safety layers for agents; they are opinions and pitches, not market data.
 
+### Three ways to come up with startup ideas: Musk, Thiel and Graham
+**Who:** Brian Armstrong (@brian_armstrong), CEO of Coinbase, co-founder of ResearchHub and NewLimit, per his X bio.  
+**Take:** Answering someone who asked how to come up with startup ideas, he describes three approaches, each named after a well-known founder or investor. The Elon Musk approach starts with a big change you want to see in the world, such as becoming multiplanetary or moving to a post-fossil-fuel economy, and works backward to the key problems and technologies that must be solved and to what would bring the first material revenue as a stepping stone toward that vision. It relies on first-principles reasoning and usefulness rather than copying existing solutions, and he says being more ambitious helps attract smart people and means less competition. The Peter Thiel approach looks for something contrarian but right, an important truth most people disagree with or overlook, asking what valuable company nobody is building or what important truth few people agree with you on, and builds on that secret toward a strong, defensible position. The Paul Graham approach finds a real problem that you or people close to you actually have and builds the product you would want; he says the best ideas are usually noticed rather than invented, coming from living at the edge of a domain and spotting what is missing, and prefers something a small group wants urgently over something a large group wants mildly. He adds that it is fine if the first idea seems small, since it can grow, but notes this contradicts the Musk approach of starting with the ambitious end state. He closes by saying he keeps a notepad of startup ideas and writes them down whenever inspiration strikes, and that, like anything, doing it repeatedly and failing many times makes you better at it. He does not say which approach he prefers. Replies are mostly jokes or criticism of him personally; one notes that two of the approaches are inverses, top-down versus bottom-up.
+
+> **@brian_armstrong:** Focus on first-principles reasoning and usefulness rather than copying existing solutions. Be more ambitious in your thinking - it will help attract smart people, and you'll have less competition.
+>
+> **@brian_armstrong:** Look for something that is contrarian but right - an important truth that most people disagree with or overlook.
+>
+> **@brian_armstrong:** The best ideas are usually noticed rather than invented - they come from living at the edge of a domain and spotting what’s missing.
+>
+> **@brian_armstrong:** I keep a notepad of startup ideas and write them down whenever inspiration strikes. Like anything, keep doing it and fail a bunch of times to get better at it.
+
+**Post:** https://x.com/brian_armstrong/status/2134411471450779679 · 2026-12-19 (UTC)  
+**Why it matters for builders:** The three approaches give different starting points for a new project, from a large end vision, to a contrarian insight, to a problem felt first-hand; the note that a small first idea can grow is useful for solo builders choosing between ambition and a narrow, urgent need.
+
 ## Agent workflow
 
 ### Make your repo easier for agents to navigate
@@ -420,6 +435,34 @@ Replies question whether the figure covers pre-training only or all training inc
 
 **Post:** https://x.com/Sam_McCandlish/status/2128885908955160845 · 2026-12-04 (UTC)  
 **Why it matters for builders:** If capability is decoupling from raw training compute, smaller and more efficient models will keep improving quickly, which favours on-device and low-cost inference plans; and the regulatory line that defines "frontier" may move down.
+
+### Random musings on AI acceleration: gaps in understanding and diffusion, agent swarms, cyber risk and 2027
+**Who:** Elad Gil (@eladgil), entrepreneur and investor, per his X bio.  
+**Take:** In a long article he says everything in AI keeps accelerating and tech is in deep turbulence, where each year feels like two or three normal years, companies add a billion in revenue from nothing in two years, and most of the world has not felt much impact yet. He warns many of his predictions will be wrong. His main points:
+- **Ramp into the singularity.** He calls November 2025, with Claude Opus 4.5 and its coding ability, one of the most important moments in tech history, when the agentic era and recursive self-improvement became priorities; he expects 2027 to be an even bigger year.
+- **Two gaps.** Capability grows exponentially while communication is roughly linear and diffusion slower, so the labs are about six months ahead of the rest of Bay Area AI, which is ahead of the rest of tech, which is a year or more ahead of the world. Because deployment lags further, he thinks today's lab revenues will look small in three to five years.
+- **Exponential versus linear companies.** Companies that drive a technology shift become generational; exponential companies deserve exponential valuations, and markets go bad when linear companies get them, as in 2020 and 2021 and, he says, often now.
+- **The 99%, 1% and 0.0001%.** Most people will use chat assistants and be roughly linear; the AI-native 1% will be massively accelerated; eventually the groups collapse as linear institutions cannot compete. Capital matters more because money buys tokens and tokens are intelligence. The 0.0001% at the top labs with early access will reach discoveries first.
+- **Reworking companies and agent swarms.** Enterprises have not yet reorganised around AI as factories once reorganised around electricity; he expects smaller teams and more shards, and a shift from a chatbot intern to virtual agent departments. He sees a move to default agentic swarms, citing OpenAI running roughly 10,000 agents in parallel on Navier-Stokes, and criticises "swarm" as threatening wording that hurts AI's public image.
+- **Cyber.** Decades of code written with little security focus are exposed now that individuals can have nation-state-level attack capability; he expects more attacks, defence revenue and discourse in 2027, while warning that media and anti-progress movements may overemphasise incidents.
+- **Stacking S curves, RSI and governance.** He hears that models "suddenly work" for problems from biology to physical builds, and expects more fields to flip in 2027. He distinguishes weak recursive self-improvement, already here, from strong RSI, and expects internal guardrails for enterprise agents to become their own security area.
+- **Convergence and giving up faster.** Code, cyber and knowledge work, and search, agents and commerce, will blur, with mergers and failures. Because markets are so open, a startup should hit fast growth quickly, and if it does not, it is better to move on than grind.
+- **Hardware, biopharma and biohacking.** Hardware design and hardware/software co-design will speed up as kernels can be engineered in days; in ten years the biggest biopharma companies will be AI-verticalised ones, slowed by regulation, while advanced consumer biohacking and biosafety concerns grow.
+- **Transparency, physics, taste and open weights.** AI-assisted checking of papers and people increases transparency and makes privacy harder; he expects progress in physics. He describes types of AI taste, both in choosing tools and in solving problems in unfamiliar ways. Open-weight models remain two to three quarters behind but matter for startups, with regulatory risk in 2027.
+- **Countries, hedge funds and optimism.** Countries must decide whether they only use AI or also supply it; AI hedge funds are arriving. He likens the moment to people living in different eras at once, and ends optimistically about curing disease and scientific discovery, while navigating cyber risks, with 2027 a big year.
+
+In replies he mostly thanks people; asked about a point, he replied "Nothing nonobvious".
+
+> **@eladgil:** AI capabilities are compounding on an exponent. Communication of AI is linear-ish and propagates via traditional media and word of mouth. Diffusion of AI is even slower.
+>
+> **@eladgil:** Bad things happen when you pay exponential prices for linear companies.
+>
+> **@eladgil:** Markets are so open and capabilities so new in AI that your startup should hit fast growth quickly. If it doesnt, it means what you are doing is not good. Dont try to grind forever, move on quickly.
+>
+> **@eladgil:** Now is a good time to be optimistic about the future.
+
+**Post:** https://x.com/eladgil/status/2133665154470683001 · 2026-12-17 (UTC)  
+**Why it matters for builders:** The gap between what frontier models can do and how widely they are adopted is framed as an opportunity, and the advice to drop ideas that don't grow quickly is a practical test for small teams; the predictions are speculative and the author notes he has backed companies mentioned in the article.
 
 ## Leadership
 

@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**191 entries** · last updated 2026-12-19
+**203 entries** · last updated 2026-12-22
 
 ## Use it as a plugin
 
@@ -29,6 +29,18 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-21 | [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md) | `game-dev` `ui` `ux` `references` `mcp` `agents` `design` | Searchable game UI references and clips, reachable by agents through MCP and CLI |
+| 2026-12-21 | [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md) | `coding-agents` `code-search` `google` `open-source` `agent-tooling` `cost` `developer-tools` | A shared code graph so agents query callers and tests instead of searching files |
+| 2026-12-21 | [YC's Requests for Startups and a16z's Big Ideas for 2027, collected in one carousel](entries/2026-12-21-yc-a16z-startup-ideas-requests-2027.md) | `startup-ideas` `agents` `yc` `a16z` `market-trends` `resources` | Investor request lists for 2026-2027, heavy on agent collaboration, permissions and world models |
+| 2026-12-20 | [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md) | `astra` `3d` `procedural` `blender` `image-to-3d` `asset-pipeline` `game-dev` | Detailed procedural props from a general model, after about eight rounds of fixes |
+| 2026-12-20 | [Same scene, four prompts: how added camera, physics and timing detail changes an Astra 6.3 video](entries/2026-12-20-four-prompts-mountain-giant-scene-detail-progression.md) | `astra` `prompting` `video-generation` `3d` `cinematics` `game-dev` | Layering appearance, camera, physics and timed beats in a generation prompt; replies question the comparison |
+| 2026-12-20 | [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md) | `3d` `rust` `mcp` `agents` `cad` `blender` `open-source` `3d-modeling` | Tiny headless B-rep modeler for agents; not a full Blender replacement, GPL-3.0 |
+| 2026-12-19 | [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md) | `game-dev` `unreal` `blender` `astra` `nano-banana` `video-generation` `animation` `agent-workflow` `3d` | Blockouts restyled into concepts, then rebuilt with a second agent scoring the match, as a reference-driven game pipeline |
+| 2026-12-19 | [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md) | `web-design` `resources` `shaders` `3d` `motion` `prompting` `design` | Prompt, font, shader and UI-block resources for AI-assisted web design |
+| 2026-12-18 | [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md) | `blender` `astra` `prompting` `3d` `rendering` `pbr` `game-dev` | A structured scene brief versus a first prompt, and why iteration matters |
+| 2026-12-18 | [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md) | `skills` `claude` `anthropic` `agent-workflow` `verification` `prompting` | Expected attempts, a list of shortcuts that do not count, deliberate breakage and example pointers for skill files |
+| 2026-12-18 | [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md) | `mobile` `ios` `agents` `agent-workflow` `skills` `mcp` `app-store` `growth` `monetization` | Six agent roles sharing one complaints file, from finding an app to pricing and growth |
+| 2026-12-18 | [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md) | `antigravity` `gemini` `nano-banana` `threejs` `skills` `game-dev` `3d` `resources` | Agent skill packs plus three.js building blocks for browser 3D worlds |
 | 2026-12-17 | [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md) | `claude-code` `claude` `agent-workflow` `claude-md` `security` `sandbox` `hooks` `ci` `verification` `long-running-agents` | Long unattended sessions need deny rules, sandboxes, hooks and CI instead of prompt instructions |
 | 2026-12-17 | [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md) | `game-dev` `skills` `codex` `claude-code` `game-feel` `performance` `playtesting` `open-source` | An audit skill plus specialist skills turn game-dev lessons into reviewable agent checks |
 | 2026-12-17 | [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md) | `codex` `gpt` `skills` `agents-md` `agent-workflow` `long-running-agents` `verification` `cost` `security` | A third-party Codex setup pack; read the installer and skills first, and measure any claimed savings |
@@ -259,6 +271,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
 ### `claude`
+- [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
 - [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
@@ -300,6 +313,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 ### `mcp`
+- [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
+- [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
+- [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
 - [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
 - [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
 - [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
@@ -319,6 +335,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 - [Blender Bench v1: frontier LLMs on 20 real Blender workflows](entries/2026-09-30-blender-bench-v1.md)
 ### `skills`
+- [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
+- [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
+- [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
 - [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
@@ -355,6 +374,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
+- [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
+- [YC's Requests for Startups and a16z's Big Ideas for 2027, collected in one carousel](entries/2026-12-21-yc-a16z-startup-ideas-requests-2027.md)
+- [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
 - [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
 - [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
 - [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
@@ -388,6 +411,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [Graphical: design visual languages and style components for coding agents](entries/2026-10-05-graphical-visual-language-tool.md)
 ### `mobile`
+- [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 - [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
@@ -420,6 +444,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code built-in plugin: You Should Know](entries/2026-10-02-claude-code-you-should-know-plugin.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `ios`
+- [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Seven principles for feature flags at scale on iOS](entries/2026-10-18-ios-feature-flags-principles.md)
 - [Rejected under 2.5.19 for test switches left in a release build](entries/2026-10-18-hidden-test-switches-app-review.md)
 - [Checklist for fast App Store approval](entries/2026-10-18-apple-fast-approval-checklist.md)
@@ -429,6 +454,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Avoiding Apple rejections for 'spam/slop' apps](entries/2026-10-09-apple-app-review-slop-rejections.md)
 - [baguette: browser-based iOS simulators that agents can drive](entries/2026-10-08-baguette-ios-sim-agents.md)
 ### `app-store`
+- [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Localising app subscription prices by purchasing power, with an agent doing the tier maths](entries/2026-11-18-ppp-localized-app-store-pricing.md)
 - [Rejected under 2.5.19 for test switches left in a release build](entries/2026-10-18-hidden-test-switches-app-review.md)
 - [The "boring pages" an AI-built app still needs before launch](entries/2026-10-19-legal-pages-before-launch.md)
@@ -438,6 +464,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Avoiding Apple rejections for 'spam/slop' apps](entries/2026-10-09-apple-app-review-slop-rejections.md)
 ### `blender`
+- [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
+- [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
+- [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
+- [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md)
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 - [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
 - [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
@@ -523,6 +553,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Leviathan: agents search huge databases in ~436 tokens](entries/2026-10-05-leviathan-agent-indexer.md)
 - [Matt Pocock: /retro your agent sessions to make the repo easier to navigate](entries/2026-10-02-retro-repo-navigability.md)
 ### `design`
+- [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
+- [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
 - [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
@@ -541,6 +573,12 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
 - [oh-my-mermaid: architecture diagrams from a codebase via Claude Code](entries/2026-10-08-oh-my-mermaid-architecture-diagrams.md)
 ### `game-dev`
+- [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
+- [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
+- [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
+- [Same scene, four prompts: how added camera, physics and timing detail changes an Astra 6.3 video](entries/2026-12-20-four-prompts-mountain-giant-scene-detail-progression.md)
+- [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md)
+- [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
 - [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
 - [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
 - [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
@@ -611,6 +649,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [baguette: browser-based iOS simulators that agents can drive](entries/2026-10-08-baguette-ios-sim-agents.md)
 - [Evidence: agent-written unit/integration tests don't improve success](entries/2026-10-08-ai-written-tests-dont-help.md)
 ### `threejs`
+- [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
 - [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
 - [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
 - [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
@@ -623,6 +662,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [475 Claude Opus 5.5 demo videos with prompts in one repo](entries/2026-10-03-475-opus-video-demos-repo.md)
 - [Opus 5.5 builds a Three.js night-city game with Blender + image-gen](entries/2026-10-02-opus-threejs-city-game.md)
 ### `ui`
+- [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
 - [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
@@ -647,6 +687,13 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Launch video from HTML + GSAP rendered by HyperFrames](entries/2026-10-08-hyperframes-launch-video.md)
 - [20 repos for agent-made motion design (claude-motion, HyperFrames, Remotion, GSAP)](entries/2026-10-08-20-motion-design-repos.md)
 ### `3d`
+- [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
+- [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
+- [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
+- [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
+- [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
+- [Same scene, four prompts: how added camera, physics and timing detail changes an Astra 6.3 video](entries/2026-12-20-four-prompts-mountain-giant-scene-detail-progression.md)
+- [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md)
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 - [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
 - [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
@@ -677,6 +724,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `agent-workflow`
+- [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
+- [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
+- [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
 - [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
 - [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
@@ -719,6 +769,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Solo developer's 50-agent stack: $545k MRR, 1,089 PRs in a week](entries/2026-10-13-solo-dev-50-agent-stack.md)
 - [Codex memory: swap the default memory models in config](entries/2026-10-13-codex-memory-model-upgrade.md)
 ### `asset-pipeline`
+- [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md)
 - [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
@@ -756,6 +807,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Codex usage resets can only be used near the limit](entries/2026-10-04-codex-reset-caveat.md)
 - [AGENTS.md that stops agents over-engineering](entries/2026-10-04-agents-md-simplest-code.md)
 ### `cost`
+- [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
@@ -769,6 +821,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code idle compaction saves uncached-input cost](entries/2026-10-14-claude-code-idle-compaction.md)
 - [What AI coding subscriptions are worth at API prices](entries/2026-10-01-subscription-vs-api-cost.md)
 ### `image-to-3d`
+- [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md)
 - [The Little Prince as a 3D story game in 16 days with Opus, Tripo and Blender](entries/2026-10-13-little-prince-3d-story-game.md)
 - [GPT-6.1 Sol + Blender MCP: multi-view photos to textured model in <10 min](entries/2026-10-03-gpt-sol-blender-mcp-photos-to-3d.md)
 - [Pixel Match: local image-to-3D that keeps source pixels after retopo](entries/2026-09-30-pixel-match-image-to-3d.md)
@@ -779,6 +832,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `open-source`
+- [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
+- [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 - [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
 - [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
@@ -809,6 +864,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Sound-design prompt for Opus/Fable motion design](entries/2026-10-09-opus-sound-design-prompt.md)
 - [475 Claude Opus 5.5 demo videos with prompts in one repo](entries/2026-10-03-475-opus-video-demos-repo.md)
 ### `resources`
+- [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
+- [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
+- [YC's Requests for Startups and a16z's Big Ideas for 2027, collected in one carousel](entries/2026-12-21-yc-a16z-startup-ideas-requests-2027.md)
 - [A roundup of large agent and skill repos for Claude Code (and which are actually Anthropic's)](entries/2026-10-18-agent-and-skill-repo-roundup.md)
 - [10 free repos for building 3D games with Claude Code](entries/2026-10-20-ten-repos-3d-games-claude-code.md)
 - [Skill Issue: agent skills ranked by what people actually use](entries/2026-10-19-skill-issue-ranked-agent-skills.md)
@@ -822,6 +880,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Submit sitemaps to Bing Webmaster Tools and IndexNow](entries/2026-10-11-bing-indexnow-sitemap.md)
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 ### `agent-tooling`
+- [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 - [20 open-source repos for cutting what an agent swarm burns in tokens](entries/2026-11-17-twenty-repos-to-cut-agent-token-costs.md)
@@ -839,6 +898,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code replaces an ad-heavy Android TV launcher](entries/2026-10-17-claude-code-android-tv-launcher.md)
 - [Google Play lets you install private vibe-coded apps](entries/2026-10-13-google-play-private-vibe-coded-apps.md)
 ### `animation`
+- [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
 - [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
 - [A Claude skill that turns an SVG into a 60 fps animation](entries/2026-10-22-svg-to-60fps-motion-skill.md)
@@ -863,6 +923,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A CLAUDE.md built from Boris Cherny's workflow tips](entries/2026-10-04-claude-md-best-practices.md)
 - [Boris Cherny's 28-min Claude Code talk (CLAUDE.md, memory, parallel sessions)](entries/2026-10-04-boris-cherny-claude-code-talk.md)
 ### `coding-agents`
+- [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [A passwords.txt honeypot that cuts the network when anything reads it](entries/2026-11-15-passwords-txt-honeypot-exfiltration-killswitch.md)
 - [Evidence: agent-written unit/integration tests don't improve success](entries/2026-10-08-ai-written-tests-dont-help.md)
@@ -1025,6 +1086,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `gaussian-splat`
 - [image-blaster: photo to explorable 3D world (repost of a May demo)](entries/2026-10-03-image-blaster-photo-to-3d-world.md)
 ### `gemini`
+- [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
 - [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
 - [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
@@ -1035,6 +1097,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `google-play`
 - [Google Play lets you install private vibe-coded apps](entries/2026-10-13-google-play-private-vibe-coded-apps.md)
 ### `growth`
+- [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [A one-page summary of Nikita Bier's advice on making consumer apps go viral](entries/2026-11-18-nikita-bier-virality-one-pager.md)
 - [Analysing 4.5M TikToks: viral UGC isn't luck, and it isn't the format](entries/2026-10-20-tiktok-ugc-virality-analysis.md)
 - [How Railway grew via AI recommendations (AI SEO)](entries/2026-10-14-railway-ai-seo-playbook.md)
@@ -1078,9 +1141,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SKY-001: a world model that plans CAD and BIM builds part by part](entries/2026-10-19-sky-001-engineering-world-model.md)
 - [Hugging Bay: searchable model hub with checksums, torrents and MCP](entries/2026-10-05-hugging-bay-model-hub.md)
 ### `monetization`
+- [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Localising app subscription prices by purchasing power, with an agent doing the tier maths](entries/2026-11-18-ppp-localized-app-store-pricing.md)
 - [How Block Blast! designs losses around ads](entries/2026-10-15-block-blast-ad-design-breakdown.md)
 ### `motion`
+- [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [extract-taste: an agent skill that recreates a visual reference's design language on a canvas](entries/2026-12-04-extract-taste-design-language-skill.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
@@ -1107,6 +1172,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `promo`
 - [Claude app: design/deck/doc work uses 50% less usage for two weeks](entries/2026-10-01-claude-design-usage-promo.md)
 ### `prompting`
+- [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
+- [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
+- [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
+- [Same scene, four prompts: how added camera, physics and timing detail changes an Astra 6.3 video](entries/2026-12-20-four-prompts-mountain-giant-scene-detail-progression.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md)
@@ -1129,6 +1198,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `scene-generation`
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
 ### `shaders`
+- [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
 - [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
 - [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
@@ -1181,6 +1251,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [The full SEO checklist, written as a joke fix-it prompt for vibe-coded sites](entries/2026-10-30-vibe-coded-site-seo-checklist.md)
 - [Have subagents audit 20 web performance issues](entries/2026-10-13-perf-audit-subagents.md)
 ### `web-design`
+- [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
 - [10 resources for AI-assisted 3D and animated web design](entries/2026-10-18-web-3d-design-resource-list.md)
 ### `workstation`
@@ -1190,6 +1261,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `writing`
 - [anti-slop: filters generic AI-generated UI, text and code](entries/2026-10-09-anti-slop-filter.md)
 ### `cad`
+- [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
 - [SKY-001: a world model that plans CAD and BIM builds part by part](entries/2026-10-19-sky-001-engineering-world-model.md)
 ### `world-models`
 - [SKY-001: a world model that plans CAD and BIM builds part by part](entries/2026-10-19-sky-001-engineering-world-model.md)
@@ -1200,6 +1272,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
 - [CLI-Anything: wrap desktop apps like Blender and GIMP as CLIs agents can drive](entries/2026-10-15-cli-anything-desktop-apps-for-agents.md)
 ### `unreal`
+- [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
 - [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
 - [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
 - [Epic's Unreal Engine skills plugin lets Claude Code drive a running Unreal Editor](entries/2026-10-20-epic-unreal-engine-claude-code-plugin.md)
@@ -1299,6 +1372,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 ### `verification`
+- [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
@@ -1327,6 +1401,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `geometry-nodes`
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 ### `procedural`
+- [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 ### `rwkv`
@@ -1382,6 +1457,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 ### `rendering`
+- [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
 - [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
@@ -1389,6 +1465,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 ### `ux`
+- [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 ### `remotion`
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
@@ -1409,6 +1486,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [Nano Banana 3: image edits by object and layer, hex colours, fonts, transparent backgrounds and SVG output](entries/2026-12-08-nano-banana-3-layers-svg-editing.md)
 ### `nano-banana`
+- [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
+- [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
 - [Nano Banana 3 for game asset design: a 10-scenario guide built on the gemini-api CLI, plus Google AI Pro and Ultra API credits](entries/2026-12-17-nano-banana-3-game-asset-guide-google-ai-plan-credits.md)
 - [Texturing a Blender character with Nano Banana 3: paint 13 clay renders, then project them back onto the mesh](entries/2026-12-10-nano-banana-3-blender-multiview-character-texturing.md)
 - [From a sketch to an explorable 3D terrain scene with Nano Banana 3, a terrain pipeline and shader skills](entries/2026-12-10-nano-banana-3-sketch-to-3d-terrain-shader-skills.md)
@@ -1482,6 +1561,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `frontend`
 - [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
 ### `google`
+- [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
 - [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
 ### `hair`
 - [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
@@ -1500,6 +1580,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `openstreetmap`
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 ### `pbr`
+- [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
 - [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
 ### `procedural-audio`
 - [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
@@ -1516,6 +1597,37 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `vfx`
 - [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 ### `video-generation`
+- [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
+- [Same scene, four prompts: how added camera, physics and timing detail changes an Astra 6.3 video](entries/2026-12-20-four-prompts-mountain-giant-scene-detail-progression.md)
 - [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 ### `water`
 - [AnyWater: a free ocean system matched across Unreal Engine 5, Blender and three.js, surface and underwater](entries/2026-12-16-anywater-ocean-matched-across-unreal-blender-threejs.md)
+### `references`
+- [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
+### `code-search`
+- [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
+### `developer-tools`
+- [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
+### `startup-ideas`
+- [YC's Requests for Startups and a16z's Big Ideas for 2027, collected in one carousel](entries/2026-12-21-yc-a16z-startup-ideas-requests-2027.md)
+### `yc`
+- [YC's Requests for Startups and a16z's Big Ideas for 2027, collected in one carousel](entries/2026-12-21-yc-a16z-startup-ideas-requests-2027.md)
+### `a16z`
+- [YC's Requests for Startups and a16z's Big Ideas for 2027, collected in one carousel](entries/2026-12-21-yc-a16z-startup-ideas-requests-2027.md)
+### `market-trends`
+- [YC's Requests for Startups and a16z's Big Ideas for 2027, collected in one carousel](entries/2026-12-21-yc-a16z-startup-ideas-requests-2027.md)
+### `astra`
+- [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md)
+- [Same scene, four prompts: how added camera, physics and timing detail changes an Astra 6.3 video](entries/2026-12-20-four-prompts-mountain-giant-scene-detail-progression.md)
+- [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
+- [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
+### `cinematics`
+- [Same scene, four prompts: how added camera, physics and timing detail changes an Astra 6.3 video](entries/2026-12-20-four-prompts-mountain-giant-scene-detail-progression.md)
+### `rust`
+- [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
+### `3d-modeling`
+- [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
+### `anthropic`
+- [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
+### `antigravity`
+- [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
