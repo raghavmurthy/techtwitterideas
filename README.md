@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**203 entries** · last updated 2026-12-22
+**212 entries** · last updated 2026-12-24
 
 ## Use it as a plugin
 
@@ -29,9 +29,18 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-23 | [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md) | `claude-code` `agent-workflow` `verification` `skills` `coding-agents` `productivity` `mcp` `automation` | Twelve current Claude Code habits, centred on verification and less scaffolding |
+| 2026-12-23 | [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md) | `blender` `opus` `mcp` `prompting` `3d` `rendering` `pbr` `game-dev` `art-direction` | A reference game sets art direction; materials, lighting and failure modes make it convincing |
+| 2026-12-23 | [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md) | `opencv` `python` `numpy` `computer-vision` `mixed-reality` `creative-coding` `3d` `tracking` | Finger-tracked drawing turned into animated 3D; tracking and collision details not yet shared |
+| 2026-12-22 | [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md) | `blender` `opus` `mcp` `prompting` `3d` `rendering` `pbr` `game-dev` `cycles` | A structured scene brief versus a first prompt, with the full final prompt |
+| 2026-12-22 | [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md) | `game-dev` `rendering` `prompting` `pbr` `lighting` `post-processing` `indie-dev` `performance` | A rendering checklist prompt; replies ask for engine and frame-rate targets |
+| 2026-12-22 | [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md) | `blender` `cycles` `procedural` `python` `opus` `open-source` `3d` `animation` `audio` `rendering` | MIT-licensed procedural film pipeline with synthesised sound, editable end to end |
 | 2026-12-21 | [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md) | `game-dev` `ui` `ux` `references` `mcp` `agents` `design` | Searchable game UI references and clips, reachable by agents through MCP and CLI |
 | 2026-12-21 | [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md) | `coding-agents` `code-search` `google` `open-source` `agent-tooling` `cost` `developer-tools` | A shared code graph so agents query callers and tests instead of searching files |
 | 2026-12-21 | [YC's Requests for Startups and a16z's Big Ideas for 2027, collected in one carousel](entries/2026-12-21-yc-a16z-startup-ideas-requests-2027.md) | `startup-ideas` `agents` `yc` `a16z` `market-trends` `resources` | Investor request lists for 2026-2027, heavy on agent collaboration, permissions and world models |
+| 2026-12-21 | [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md) | `claude` `opus` `prompting` `agent-workflow` `coding-agents` `verification` `3d` `animation` `claude-code` | Official guide: goal plus scoring, reference images, follow-ups and limits on self-checking |
+| 2026-12-21 | [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md) | `security` `supply-chain` `skills` `agents` `claude-code` `cursor` `codex` `vercel` `agent-tooling` | Popularity ranks and safety badges failed; skill provenance matters for agent installs |
+| 2026-12-21 | [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md) | `video-generation` `ai-video` `pricing` `cost` `minimax` `generative-media` | Very cheap video generation; replies note cost per usable shot depends on rerolls |
 | 2026-12-20 | [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md) | `astra` `3d` `procedural` `blender` `image-to-3d` `asset-pipeline` `game-dev` | Detailed procedural props from a general model, after about eight rounds of fixes |
 | 2026-12-20 | [Same scene, four prompts: how added camera, physics and timing detail changes an Astra 6.3 video](entries/2026-12-20-four-prompts-mountain-giant-scene-detail-progression.md) | `astra` `prompting` `video-generation` `3d` `cinematics` `game-dev` | Layering appearance, camera, physics and timed beats in a generation prompt; replies question the comparison |
 | 2026-12-20 | [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md) | `3d` `rust` `mcp` `agents` `cad` `blender` `open-source` `3d-modeling` | Tiny headless B-rep modeler for agents; not a full Blender replacement, GPL-3.0 |
@@ -235,6 +244,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 ## By tag
 ### `claude-code`
+- [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
+- [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
+- [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
 - [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
@@ -271,6 +283,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
 ### `claude`
+- [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
 - [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
 - [A free Claude skill for cinematic, luxury-looking landing pages: MotionSites Web Builder](entries/2026-12-16-claude-skill-cinematic-luxury-landing-pages-motionsites.md)
@@ -313,6 +326,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 ### `mcp`
+- [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
+- [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
+- [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
 - [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
@@ -335,6 +351,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 - [Blender Bench v1: frontier LLMs on 20 real Blender workflows](entries/2026-09-30-blender-bench-v1.md)
 ### `skills`
+- [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
+- [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
@@ -374,6 +392,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
 - [YC's Requests for Startups and a16z's Big Ideas for 2027, collected in one carousel](entries/2026-12-21-yc-a16z-startup-ideas-requests-2027.md)
@@ -464,6 +483,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Avoiding Apple rejections for 'spam/slop' apps](entries/2026-10-09-apple-app-review-slop-rejections.md)
 ### `blender`
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
+- [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
+- [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
 - [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
 - [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
 - [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
@@ -522,6 +544,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Primitives → skills → feature loop against AI slop](entries/2026-10-08-primitives-skills-loop.md)
 - [AGENTS.md that stops agents over-engineering](entries/2026-10-04-agents-md-simplest-code.md)
 ### `audio`
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [Playing any song with 64 clips of one person's voice, built with an AI coding model](entries/2026-11-17-voice-note-sampler-64-clips.md)
 - [earshot v0.3: 201 code-made sound effects, timed to the exact frame](entries/2026-10-18-earshot-code-made-sound-effects.md)
@@ -573,6 +596,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
 - [oh-my-mermaid: architecture diagrams from a codebase via Claude Code](entries/2026-10-08-oh-my-mermaid-architecture-diagrams.md)
 ### `game-dev`
+- [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
+- [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
+- [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
 - [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
 - [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
 - [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
@@ -687,6 +713,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Launch video from HTML + GSAP rendered by HyperFrames](entries/2026-10-08-hyperframes-launch-video.md)
 - [20 repos for agent-made motion design (claude-motion, HyperFrames, Remotion, GSAP)](entries/2026-10-08-20-motion-design-repos.md)
 ### `3d`
+- [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
+- [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
+- [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
+- [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
 - [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
 - [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
 - [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
@@ -724,6 +755,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `agent-workflow`
+- [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
+- [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
 - [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
@@ -794,6 +827,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [20 speed fixes for vibe-coded apps](entries/2026-10-12-speedmaxxing-vibe-coded-apps.md)
 - [20-item pre-launch prompt for vibe-coded apps](entries/2026-10-09-pre-launch-20-checks.md)
 ### `codex`
+- [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
@@ -807,6 +841,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Codex usage resets can only be used near the limit](entries/2026-10-04-codex-reset-caveat.md)
 - [AGENTS.md that stops agents over-engineering](entries/2026-10-04-agents-md-simplest-code.md)
 ### `cost`
+- [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md)
 - [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
@@ -832,6 +867,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `open-source`
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
 - [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
 - [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
@@ -880,6 +916,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Submit sitemaps to Bing Webmaster Tools and IndexNow](entries/2026-10-11-bing-indexnow-sitemap.md)
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 ### `agent-tooling`
+- [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
 - [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
@@ -898,6 +935,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code replaces an ad-heavy Android TV launcher](entries/2026-10-17-claude-code-android-tv-launcher.md)
 - [Google Play lets you install private vibe-coded apps](entries/2026-10-13-google-play-private-vibe-coded-apps.md)
 ### `animation`
+- [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
 - [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
 - [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
 - [A Claude skill and 50 shot templates for driving Blender over MCP to make 3D explainer animations](entries/2026-12-07-claude-blender-mcp-50-shot-templates.md)
@@ -923,6 +962,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A CLAUDE.md built from Boris Cherny's workflow tips](entries/2026-10-04-claude-md-best-practices.md)
 - [Boris Cherny's 28-min Claude Code talk (CLAUDE.md, memory, parallel sessions)](entries/2026-10-04-boris-cherny-claude-code-talk.md)
 ### `coding-agents`
+- [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
+- [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [A passwords.txt honeypot that cuts the network when anything reads it](entries/2026-11-15-passwords-txt-honeypot-exfiltration-killswitch.md)
@@ -954,6 +995,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Cloudflare drops 'clef' on Hugging Face (Apache 2.0)](entries/2026-10-01-cloudflare-clef-hf.md)
 - [Ideogram 4.5: multi-turn image editing without artifact build-up](entries/2026-09-30-ideogram-4-5-precise-edit.md)
 ### `performance`
+- [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
 - [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
@@ -974,6 +1016,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [X research skill + media download for video editing workflows](entries/2026-10-13-x-research-skill-video-workflows.md)
 - [Claude Code hands off X research to GrokBot via a webhook skill](entries/2026-10-11-claude-code-grokbot-handoff.md)
 ### `security`
+- [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
@@ -1172,6 +1215,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `promo`
 - [Claude app: design/deck/doc work uses 50% less usage for two weeks](entries/2026-10-01-claude-design-usage-promo.md)
 ### `prompting`
+- [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
+- [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
+- [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
+- [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
 - [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
 - [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
 - [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
@@ -1347,6 +1394,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `macos`
 - [A virtual display on the Mac so a computer-use agent stops taking over your screen](entries/2026-11-09-virtual-display-for-mac-computer-use-agents.md)
 ### `automation`
+- [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md)
 - [A virtual display on the Mac so a computer-use agent stops taking over your screen](entries/2026-11-09-virtual-display-for-mac-computer-use-agents.md)
@@ -1364,6 +1412,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `collaboration`
 - [Claude Meetings: an assistant that builds docs and whiteboards during the video call](entries/2026-11-12-claude-meetings-live-artifacts-in-calls.md)
 ### `pricing`
+- [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md)
 - [Localising app subscription prices by purchasing power, with an agent doing the tier maths](entries/2026-11-18-ppp-localized-app-store-pricing.md)
 ### `linting`
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
@@ -1372,6 +1421,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 ### `verification`
+- [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
+- [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
 - [101% of Astra 6.3: 16 Codex skills, 19 AGENTS.md rules and a medium-effort Codex profile in one installer](entries/2026-12-17-101-percent-of-astra-6-3-codex-skills-agents-md-profile.md)
 - [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
@@ -1401,6 +1452,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `geometry-nodes`
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
 ### `procedural`
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
 - [Astra 6.3 reaching Tripo-like 3D detail on a tree after about eight rounds of fixes](entries/2026-12-20-astra-6-3-detailed-3d-tree-iterative-refinement.md)
 - [An endless cinematic train ride in three.js, made entirely in code by Claude Sonnet Next](entries/2026-11-29-golden-line-procedural-train-threejs.md)
 - [Two weeks, 3,958 prompts and ~8.9B tokens: a logged case study of AI agents building a procedural Blender fruit add-on](entries/2026-11-19-claude-code-blender-strawberry-study.md)
@@ -1457,6 +1509,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
 - [57 product and UX terms to use when asking an agent to build an interface](entries/2026-12-04-product-ux-vocabulary-57-words.md)
 ### `rendering`
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
+- [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
+- [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
+- [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
 - [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
 - [Voyager Cloud: GPU cloud boxes for agents running Blender and Unreal Engine, with an asset library and scene version control](entries/2026-12-17-voyager-cloud-gpu-boxes-for-blender-unreal-agents.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
@@ -1580,6 +1636,9 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `openstreetmap`
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 ### `pbr`
+- [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
+- [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
+- [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
 - [Prompting Astra 6.3 in Blender: a first-prompt versus final-prompt comparison, with the full detailed prompt](entries/2026-12-18-astra-6-3-blender-detailed-prompt-koenji-street.md)
 - [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
 ### `procedural-audio`
@@ -1587,6 +1646,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `procedural-city`
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 ### `python`
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
+- [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 ### `rigging`
 - [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
@@ -1597,6 +1658,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `vfx`
 - [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 ### `video-generation`
+- [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md)
 - [Day 1 of an AI-built game that "isn't slop": a first-person Assassin's Creed-style RPG in Unreal, driven by reference images and a critic agent](entries/2026-12-19-day-1-ai-game-first-person-assassins-creed-unreal-workflow.md)
 - [Same scene, four prompts: how added camera, physics and timing detail changes an Astra 6.3 video](entries/2026-12-20-four-prompts-mountain-giant-scene-detail-progression.md)
 - [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
@@ -1631,3 +1693,45 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
 ### `antigravity`
 - [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
+### `productivity`
+- [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
+### `opus`
+- [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
+- [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
+- [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
+### `art-direction`
+- [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
+### `opencv`
+- [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
+### `numpy`
+- [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
+### `computer-vision`
+- [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
+### `mixed-reality`
+- [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
+### `creative-coding`
+- [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
+### `tracking`
+- [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
+### `cycles`
+- [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
+- [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
+### `lighting`
+- [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
+### `post-processing`
+- [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
+### `indie-dev`
+- [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
+### `supply-chain`
+- [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
+### `cursor`
+- [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
+### `vercel`
+- [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
+### `ai-video`
+- [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md)
+### `minimax`
+- [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md)
+### `generative-media`
+- [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md)
