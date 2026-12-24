@@ -235,6 +235,21 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/NickADobos/status/2133749861615124745 · 2026-12-18 (UTC)  
 **Why it matters for builders:** As agents make it cheap to mass-produce code and content, the distinguishing question becomes whether the process protects craft and taste, which matters for games and creative tools where sameness is easy to spot.
 
+### Agents with tractors beat one expert with a scythe
+**Who:** lauren (@poteto), who works on Grok at SpaceXSI, per the X bio.  
+**Take:** She quotes a post by Aliaksandr Valialkin (@valyala), CTO of VictoriaMetrics, arguing that people who use AI to generate code because they believe it writes better code than they do have lost control of the code and are quickly becoming useless as software engineers. In that quoted post, AI is good for learning a new codebase, for quickly running experiments, for throwaway prototypes and as an extra linter on your own code, but bad as a replacement for your own judgement and skills; if you struggle to write good code, he says, use AI to improve the missing skills rather than to forget the remaining ones. Responding to that view, she says it is a common take from very senior engineers who have spent a lifetime learning to code like craftsmen and feel a major, understandable loss of identity. She answers with a line she credits to someone else: a bunch of idiots with tractors will outperform one expert with a scythe. She adds that all the vulnerabilities fought this year came from expert human code, and argues it is better to treat the moment as an opportunity to use agents as fully as possible for good, rewriting the world's software to a much higher quality. That, she says, will require new languages, much more focus on software testing and verification, and lots of agents. In a follow-up reply she adds that the tractors are built with alien tech. Replies are mixed: some senior engineers welcome moving up a level into architecture, testing and verification; others say skills atrophy when you stop coding, or ask who coordinates and checks the quality of many agents' output.
+
+> **@poteto:** this is quite a common take from very senior engineers. they've spent a lifetime learning how to code like craftsmen, and there is a major sense of identity loss (understandable)
+>
+> **@poteto:** and let's not forget that all the vulnerabilities we've been fighting this year have come from expert human code.
+>
+> **@poteto:** it's better to see this as an opportunity to use agents in a maximal way for good: rewriting all of the world's software to be of a much higher quality. this will require new languages, much more focus on software testing and verification, and lots of agents to help us
+>
+> **@valyala:** But AI is bad as a replacement for your own brain and software engineering skills. The more you rely on AI for generating the code, the dumber you become as a software engineer.
+
+**Post:** https://x.com/poteto/status/2135926240011817284 · 2026-12-24 (UTC); quoted post https://x.com/valyala/status/2135641799796384028  
+**Why it matters for builders:** The disagreement turns on where skill goes: keeping the craft of writing code by hand, or moving it into tests, verification and directing agents; teams using agents heavily still need strong checks on what those agents produce.
+
 ## Cost and tooling
 
 ### Agents can now out-build big rewrite teams
@@ -401,6 +416,29 @@ Replies tie it to Gall's law (working complex systems evolve from simple ones) a
 
 **Post:** https://x.com/nbaschez/status/2129345324418310653 · 2026-12-05 (UTC)  
 **Why it matters for builders:** It is a good structure for tutorials, onboarding and design docs, and for briefing agents: show the naive version and its failures so each added piece of complexity has a stated reason.
+
+### AGI nihilism: when the work that gave meaning can be one-shotted
+**Who:** Nicolas Bustamante (@nicbstme), working on AI at Microsoft and previously CEO of Fintool (acquired by Microsoft) and CEO of Doctrine (acquired by LexisNexis), per his X bio.  
+**Take:** He describes what he calls AGI nihilism: the increasingly pervasive feeling that most of what you spend your time and energy on will eventually be one-shotted by a superior intelligence. He gives personal examples: three days on a fairly complex engineering problem that a new model then solved almost effortlessly, and mathematician friends who spent years on problems a new model solved in minutes. For people who built their identity around intellectual ability, he calls the experience profoundly dehumanizing. He describes lying awake for three hours thinking about late nights and weekends of work, each weekend hour not spent with his wife and daughter, a trade-off he used to justify by a sense of achievement that now seems fragile if a model released months later can do the same thing in seconds.
+
+He then looks back on 2026 as exhausting: he felt forced to work at machine speed because he was the bottleneck for his agents, constantly connected to approve, steer and give feedback, with his hours dictated by machines that do not sleep. Now, at the end of 2026, he sees himself being progressively removed from the loop, for better or worse. He says that in many workflows a human in the loop is becoming a liability rather than an asset, as the work shifts to defining objectives, setting up verification loops and letting swarms of agents work autonomously, and that some days he feels like a human subagent whose main function is to click approve.
+
+He writes that it is genuinely terrifying to interact with an intelligence becoming so capable and fast that you can no longer comprehend everything it does, let alone compete with it, and wonders whether this is how other animals experience humans. He calls it bizarre that, within one lifetime, something potentially vastly more intelligent than humans is emerging. The paradox, he says, is that he loves the progress, is deeply enthusiastic about AGI and is constantly amazed by the models; but extrapolating from software engineering, mathematics and physics to biology, robotics and eventually almost every intellectual and physical endeavour leaves him staring into an existential black hole. If someone who sees it coming and embraces it finds it emotionally brutal at times, he cannot imagine the effect when it hits millions of people who have not had time to process it gradually.
+
+He says he does not have the answers, but suspects navigating the transition will require extraordinary empathy, honesty and authenticity. He suggests part of the answer may be to stop deriving self-worth from what we can accomplish and start finding it in who they are, closing that a superior intelligence may replicate everything he can do but cannot live his life for him. In replies he calls the approval role a "Meat Approver Proxy" and praises Terence Tao for staying curious about LLMs and being willing to change his mind. Other replies agree with the feeling, while one pushes back that people at the cutting edge are not powerless and can help reduce the impact.
+
+> **@nicbstme:** I think I suffer from what I’d call AGI nihilism.
+>
+> **@nicbstme:** It’s this increasingly pervasive feeling that most of what you spend your time and energy on will eventually be one-shotted by a superior intelligence.
+>
+> **@nicbstme:** In many workflows, having a human in the loop is becoming a liability rather than an asset. It’s increasingly about defining objectives, establishing verification loops and letting swarms of agents work towards them autonomously. Some days I feel like a human subagent whose primary function is to click approve.
+>
+> **@nicbstme:** Perhaps part of the answer is to stop deriving our sense of self-worth from what we can accomplish and start finding it in who we are.
+>
+> **@nicbstme:** A superior intelligence may eventually replicate everything I can do. But it cannot live my life for me!
+
+**Post:** https://x.com/nicbstme/status/2135928039590805633 · 2026-12-24 (UTC)  
+**Why it matters for builders:** It puts a personal cost on the shift toward agents working autonomously, and frames the human role as setting objectives and verification rather than doing the work; the emotional side of that change may matter for how teams adopt agents.
 
 ## AI labs and safety
 
