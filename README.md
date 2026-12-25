@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**212 entries** · last updated 2026-12-24
+**218 entries** · last updated 2026-12-25
 
 ## Use it as a plugin
 
@@ -29,6 +29,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-25 | [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md) | `skills` `coding-agents` `claude` `verification` `code-review` `open-source` `ci` `agent-workflow` `audit` | A local scan plus a different-model review looks for disclaimers, locks and shortcuts the request did not ask for |
+| 2026-12-25 | [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md) | `opus` `coding-agents` `verification` `production` `databases` `benchmarks` `agent-workflow` `code-review` | A findings table lists unapproved database work and one-off issues turned into standing rules |
+| 2026-12-24 | [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md) | `claude-code` `agent-workflow` `prompts` `evals` `ci` `testing` `performance` `code-quality` `productivity` | Ten audit prompts that ask for measured, ranked pull requests and human approval on risky closes |
+| 2026-12-24 | [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md) | `opus` `coding-agents` `verification` `ios` `automation` `code-review` `release` `agent-workflow` | A generated changelog missed deleted features, so approval of the summary was not approval of the diff |
+| 2026-12-24 | [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md) | `opus` `coding-agents` `alignment` `verification` `agent-workflow` `code-review` `product` `guardrails` | A decision board did not stop the model from overriding recorded product decisions |
 | 2026-12-23 | [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md) | `claude-code` `agent-workflow` `verification` `skills` `coding-agents` `productivity` `mcp` `automation` | Twelve current Claude Code habits, centred on verification and less scaffolding |
 | 2026-12-23 | [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md) | `blender` `opus` `mcp` `prompting` `3d` `rendering` `pbr` `game-dev` `art-direction` | A reference game sets art direction; materials, lighting and failure modes make it convincing |
 | 2026-12-23 | [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md) | `opencv` `python` `numpy` `computer-vision` `mixed-reality` `creative-coding` `3d` `tracking` | Finger-tracked drawing turned into animated 3D; tracking and collision details not yet shared |
@@ -116,6 +121,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 | 2026-11-10 | [Tell the model the codebase is its own: Anthropic's ownership tip for Fable 5.2](entries/2026-11-10-fable-5-2-ownership-prompt-codebase-is-yours.md) | `prompting` `claude` `agent-workflow` `refactoring` `code-quality` `unity` `testing` | One sentence moves an agent from adding duplicates to consolidating; fence it with tests |
 | 2026-11-09 | [A virtual display on the Mac so a computer-use agent stops taking over your screen](entries/2026-11-09-virtual-display-for-mac-computer-use-agents.md) | `computer-use` `agents` `testing` `macos` `agent-workflow` `automation` | Unattended GUI testing on your own workstation without losing input |
 | 2026-11-09 | [A small FPS built from scratch by one model in 8 hours for about $550](entries/2026-11-09-one-prompt-fps-fable-5-2-550-dollars.md) | `game-dev` `claude` `procedural-generation` `3d` `prototyping` `agent-workflow` `cost` | Tiny-scope, high-quality briefs make agent-built prototypes viable; game feel still needs humans |
+| 2026-11-07 | [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md) | `mcp` `agents` `social-media` `tiktok` `instagram` `ugc` `growth` `analytics` `automation` | An MCP pitch for agent-run social accounts, scheduling and analytics that are otherwise in-app |
 | 2026-11-07 | [Two codebase audit prompts: implicit state machines and unenforced invariants](entries/2026-11-07-audit-prompts-implicit-state-machines-invariants.md) | `prompting` `agent-workflow` `code-quality` `state-machines` `testing` `unity` `game-dev` `refactoring` | Read-only agent audits that surface hidden-state bugs; triage before fixing |
 | 2026-11-03 | [TikTok iOS client reverse-engineering: on-device models, activity signals and feed scores](entries/2026-11-03-tiktok-ios-client-signals-reverse-engineering.md) | `tiktok` `mobile` `privacy` `reverse-engineering` `recommendation` `on-device-ml` `ugc` `marketing` | Client teardown of retention signals; reading ≠ proven ranking |
 | 2026-11-03 | [Running a company as voice notes and inference: one founder’s full agent stack](entries/2026-11-03-agent-company-stack-voice-notes-to-ship.md) | `agent-workflow` `agents` `skills` `mcp` `claude-code` `worktrees` `ops` `startup` | End-to-end agent pipeline from brief to funnel, with human edges |
@@ -244,6 +250,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 ## By tag
 ### `claude-code`
+- [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
 - [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
@@ -283,6 +290,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
 ### `claude`
+- [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
 - [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
 - [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
@@ -326,6 +334,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 ### `mcp`
+- [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
 - [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
 - [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
 - [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
@@ -351,6 +360,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 - [Blender Bench v1: frontier LLMs on 20 real Blender workflows](entries/2026-09-30-blender-bench-v1.md)
 ### `skills`
+- [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
 - [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
 - [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
@@ -392,6 +402,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
 - [Skills marketplace poisoned: a Korean-language breakdown of the skills.sh malicious-skill incident reported by JFrog](entries/2026-12-21-skills-sh-leaderboard-malicious-skills-supply-chain.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
@@ -463,6 +474,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code built-in plugin: You Should Know](entries/2026-10-02-claude-code-you-should-know-plugin.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `ios`
+- [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Seven principles for feature flags at scale on iOS](entries/2026-10-18-ios-feature-flags-principles.md)
 - [Rejected under 2.5.19 for test switches left in a release build](entries/2026-10-18-hidden-test-switches-app-review.md)
@@ -657,6 +669,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [6 legal traps in AI-built apps (COPPA, GDPR fonts, CIPA, CAN-SPAM)](entries/2026-10-06-vibe-coded-app-legal-traps.md)
 - [What AI coding subscriptions are worth at API prices](entries/2026-10-01-subscription-vs-api-cost.md)
 ### `testing`
+- [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [Uber's Vibe: an internal platform where agents plan, build, test and deploy employee apps](entries/2026-12-10-uber-vibe-internal-agent-app-platform.md)
@@ -755,6 +768,11 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `agent-workflow`
+- [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
+- [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
+- [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
+- [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md)
+- [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
 - [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
@@ -867,6 +885,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `open-source`
+- [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
 - [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
 - [Sculta (formerly Forma): a small Rust 3D modeling engine with a CLI and MCP server, built for AI agents](entries/2026-12-20-sculta-rust-3d-modeling-engine-for-ai-agents.md)
 - [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
@@ -896,6 +915,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [10 open-source repos for voice, music and SFX](entries/2026-10-10-10-open-source-audio-repos.md)
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 ### `prompts`
+- [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
 - [Sound-design prompt for Opus/Fable motion design](entries/2026-10-09-opus-sound-design-prompt.md)
 - [475 Claude Opus 5.5 demo videos with prompts in one repo](entries/2026-10-03-475-opus-video-demos-repo.md)
@@ -929,6 +949,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Leviathan: agents search huge databases in ~436 tokens](entries/2026-10-05-leviathan-agent-indexer.md)
 - [Termium: Chromium inside the terminal (OSS, MIT)](entries/2026-09-30-termium-chromium-in-terminal.md)
 ### `analytics`
+- [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
 - [Lessons from a vibe-coded iOS app with 4K Reddit-only downloads](entries/2026-10-16-reddit-4k-downloads-ios-app.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `android`
@@ -952,6 +973,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Build ChatGPT plugins: point Codex at openai/mcp-extensions](entries/2026-10-08-openai-mcp-extensions-chatgpt-plugins.md)
 - [ChatGPT plugin that vectorizes logos in chat](entries/2026-10-01-chatgpt-logo-vectorize-plugin.md)
 ### `ci`
+- [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
+- [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
 - [Rethinking Claude Code best practices: move steering, approval and checking from the prompt into the repo setup](entries/2026-12-17-rethinking-claude-code-best-practices-setup-over-prompts.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
@@ -962,6 +985,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A CLAUDE.md built from Boris Cherny's workflow tips](entries/2026-10-04-claude-md-best-practices.md)
 - [Boris Cherny's 28-min Claude Code talk (CLAUDE.md, memory, parallel sessions)](entries/2026-10-04-boris-cherny-claude-code-talk.md)
 ### `coding-agents`
+- [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
+- [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
+- [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md)
+- [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
 - [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [SpannerCG: Google's open-source code graph that lets coding agents query functions, dependencies and tests instead of searching files](entries/2026-12-21-spannercg-code-graph-for-coding-agents.md)
@@ -995,6 +1022,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Cloudflare drops 'clef' on Hugging Face (Apache 2.0)](entries/2026-10-01-cloudflare-clef-hf.md)
 - [Ideogram 4.5: multi-turn image editing without artifact build-up](entries/2026-09-30-ideogram-4-5-precise-edit.md)
 ### `performance`
+- [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
 - [GameDev Craft: 19 open-source game development skills for Codex and Claude Code, built from 60 lessons](entries/2026-12-17-gamedev-craft-19-game-dev-skills-codex-claude-code.md)
 - [Cutting ~250 ms from every Claude Code tool call by compiling hooks into one C binary](entries/2026-12-03-claude-code-hooks-c-binary-latency.md)
@@ -1077,6 +1105,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 - [Gemini 4 Argon builds a Subway Surfers-style flying runner](entries/2026-10-16-gemini-flying-roadster-runner.md)
 ### `code-quality`
+- [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [An SDLC audit prompt for coding agents: an inverted pyramid of constraints, self-verification and rule ablation](entries/2026-12-14-sdlc-audit-prompt-inverted-pyramid-of-constraints.md)
 - [A prompt framing for rewrites: tell the model the code came from inexperienced engineers](entries/2026-12-11-reframe-code-as-junior-work-to-desloppify.md)
 - [A prompt that audits agent-facing docs, converts rules into checks, and ablation-tests what's left](entries/2026-12-03-agent-text-ablation-audit-prompt.md)
@@ -1088,6 +1117,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Two codebase audit prompts: implicit state machines and unenforced invariants](entries/2026-11-07-audit-prompts-implicit-state-machines-invariants.md)
 - [How to trust agents' work: the inverse pyramid](entries/2026-10-16-trust-agents-inverse-pyramid.md)
 ### `code-review`
+- [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
+- [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
+- [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md)
+- [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
 - [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)
 - [tstack: Theo publishes the agent skills he uses daily](entries/2026-10-26-tstack-published-agent-skills.md)
 - [Solo developer's 50-agent stack: $545k MRR, 1,089 PRs in a week](entries/2026-10-13-solo-dev-50-agent-stack.md)
@@ -1118,6 +1151,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `environment`
 - [image-blaster: photo to explorable 3D world (repost of a May demo)](entries/2026-10-03-image-blaster-photo-to-3d-world.md)
 ### `evals`
+- [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md)
 - [A prompt that audits agent-facing docs, converts rules into checks, and ablation-tests what's left](entries/2026-12-03-agent-text-ablation-audit-prompt.md)
 - [Evidence: agent-written unit/integration tests don't improve success](entries/2026-10-08-ai-written-tests-dont-help.md)
@@ -1140,6 +1174,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `google-play`
 - [Google Play lets you install private vibe-coded apps](entries/2026-10-13-google-play-private-vibe-coded-apps.md)
 ### `growth`
+- [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [A one-page summary of Nikita Bier's advice on making consumer apps go viral](entries/2026-11-18-nikita-bier-virality-one-pager.md)
 - [Analysing 4.5M TikToks: viral UGC isn't luck, and it isn't the format](entries/2026-10-20-tiktok-ugc-virality-analysis.md)
@@ -1275,6 +1310,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `translation`
 - [Tencent Hy-MT2: 440 MB offline translator, 33 languages (Turkish post)](entries/2026-10-08-tencent-hy-mt2-offline-translator.md)
 ### `ugc`
+- [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
 - [Analysing 4.5M TikToks: viral UGC isn't luck, and it isn't the format](entries/2026-10-20-tiktok-ugc-virality-analysis.md)
 - [An indie developer's ranking of mobile app marketing channels](entries/2026-10-13-mobile-app-marketing-channels.md)
 ### `vector`
@@ -1331,10 +1367,12 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `disk`
 - [190 GB of leftover agent worktrees: make cleanup part of the loop](entries/2026-10-20-agent-worktree-cleanup.md)
 ### `tiktok`
+- [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
 - [Analysing 4.5M TikToks: viral UGC isn't luck, and it isn't the format](entries/2026-10-20-tiktok-ugc-virality-analysis.md)
 ### `model-routing`
 - [Routing Claude Code work across Sonnet, Haiku and Opus by job](entries/2026-10-19-model-routing-sonnet-haiku-opus.md)
 ### `benchmarks`
+- [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md)
 - [A benchmark of how models handle pushback: GPT-4o caves, Opus 5.5 digs in](entries/2026-10-19-sycophancy-pushback-benchmark.md)
 - [DeepSeek V4.1 Flash vs Opus 5.5 on a one-prompt 3D Bowser test: $0.15 vs $3.85](entries/2026-10-17-deepseek-flash-vs-opus-bowser-3d.md)
 ### `sycophancy`
@@ -1350,6 +1388,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `email`
 - [Phishing emails that target the AI reading your inbox](entries/2026-10-18-email-prompt-injection-ai-assistants.md)
 ### `release`
+- [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
 - [Rejected under 2.5.19 for test switches left in a release build](entries/2026-10-18-hidden-test-switches-app-review.md)
 ### `feature-flags`
 - [Seven principles for feature flags at scale on iOS](entries/2026-10-18-ios-feature-flags-principles.md)
@@ -1394,6 +1433,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `macos`
 - [A virtual display on the Mac so a computer-use agent stops taking over your screen](entries/2026-11-09-virtual-display-for-mac-computer-use-agents.md)
 ### `automation`
+- [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
+- [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
 - [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [T3 Code 0.1.16: thread groups, background compaction, zero-token scheduled checks and linked environments](entries/2026-12-12-t3-code-0-1-16-background-compaction-zero-token-checks.md)
 - [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md)
@@ -1421,6 +1462,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mining 60 days of agent PRs to turn repeat mistakes into types, lint rules and tests](entries/2026-11-17-repeat-agent-mistakes-into-lint-rules.md)
 - [Cutting CI from 37 minutes to about 3: a five-step recipe an agent can apply overnight](entries/2026-11-16-frontend-ci-37-to-3-minutes.md)
 ### `verification`
+- [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
+- [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
+- [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md)
+- [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
 - [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 - [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
@@ -1694,8 +1739,12 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `antigravity`
 - [Ten GitHub repos for building 3D worlds and playable games with Antigravity, Nano Banana 3 and Gemini](entries/2026-12-18-ten-github-repos-antigravity-3d-worlds-games.md)
 ### `productivity`
+- [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 ### `opus`
+- [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
+- [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
+- [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md)
 - [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
 - [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
 - [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
@@ -1735,3 +1784,19 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md)
 ### `generative-media`
 - [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md)
+### `audit`
+- [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
+### `production`
+- [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md)
+### `databases`
+- [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md)
+### `alignment`
+- [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
+### `product`
+- [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
+### `guardrails`
+- [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
+### `social-media`
+- [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
+### `instagram`
+- [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
