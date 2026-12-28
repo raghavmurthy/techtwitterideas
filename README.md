@@ -6,7 +6,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 
-**222 entries** · last updated 2026-12-26
+**224 entries** · last updated 2026-12-28
 
 ## Use it as a plugin
 
@@ -29,6 +29,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-27 | [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md) | `ui` `mobile` `ios` `android` `design` `personalization` `on-device` | A keyboard that reshapes keys from recorded thumb taps, with separate one-hand and two-hand layouts |
 | 2026-12-26 | [An anime pilot built entirely in code with Opus 5.6 and Clay Engine, with the source and original prompt published](entries/2026-12-26-anime-pilot-character-built-in-code-opus-clay.md) | `3d` `characters` `opus` `game-dev` `animation` `procedural` `typescript` `open-source` `skills` `claude-code` | A character defined as TypeScript, with the source, prompt and method published |
 | 2026-12-25 | [Blood Browser: a 26 MB headless browser written from scratch in Blood, with no Chromium](entries/2026-12-25-blood-browser-headless-browser-from-scratch.md) | `browser` `scraping` `agents` `mcp` `open-source` `performance` `automation` `cli` `agent-tooling` | A small headless browser for agents, with published crawl benchmarks and a note that heavy sites narrow the gap |
 | 2026-12-25 | [An audit prompt for leftover agent quota: read-only review, permission to find nothing, and checks before cleanup](entries/2026-12-25-audit-prompt-leftover-agent-quota-read-only.md) | `coding-agents` `claude-code` `audit` `prompts` `code-review` `ci` `agent-workflow` `verification` `refactoring` `codex` | Spare quota spent on a read-only audit that may find nothing, instead of an open-ended cleanup |
@@ -41,6 +42,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 | 2026-12-23 | [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md) | `claude-code` `agent-workflow` `verification` `skills` `coding-agents` `productivity` `mcp` `automation` | Twelve current Claude Code habits, centred on verification and less scaffolding |
 | 2026-12-23 | [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md) | `blender` `opus` `mcp` `prompting` `3d` `rendering` `pbr` `game-dev` `art-direction` | A reference game sets art direction; materials, lighting and failure modes make it convincing |
 | 2026-12-23 | [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md) | `opencv` `python` `numpy` `computer-vision` `mixed-reality` `creative-coding` `3d` `tracking` | Finger-tracked drawing turned into animated 3D; tracking and collision details not yet shared |
+| 2026-12-22 | [Tobi's "cracked engineering friend" prompt: ask for a 10x runtime gain, and a reported 6x result](entries/2026-12-22-tobi-cracked-engineer-friend-10x-runtime-prompt.md) | `prompts` `prompting` `performance` `coding-agents` `agents` | An ambitious runtime prompt framed as an outside claim, with replies asking for before-and-after timings |
 | 2026-12-22 | [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md) | `blender` `opus` `mcp` `prompting` `3d` `rendering` `pbr` `game-dev` `cycles` | A structured scene brief versus a first prompt, with the full final prompt |
 | 2026-12-22 | [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md) | `game-dev` `rendering` `prompting` `pbr` `lighting` `post-processing` `indie-dev` `performance` | A rendering checklist prompt; replies ask for engine and frame-rate targets |
 | 2026-12-22 | [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md) | `blender` `cycles` `procedural` `python` `opus` `open-source` `3d` `animation` `audio` `rendering` | MIT-licensed procedural film pipeline with synthesised sound, editable end to end |
@@ -410,6 +412,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [Tobi's "cracked engineering friend" prompt: ask for a 10x runtime gain, and a reported 6x result](entries/2026-12-22-tobi-cracked-engineer-friend-10x-runtime-prompt.md)
 - [Ten named gradients from Gradient Archive, offered as references for agents with generic gradient taste](entries/2026-12-25-gradient-archive-ten-gradients-for-agents.md)
 - [Blood Browser: a 26 MB headless browser written from scratch in Blood, with no Chromium](entries/2026-12-25-blood-browser-headless-browser-from-scratch.md)
 - [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
@@ -451,6 +454,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [Graphical: design visual languages and style components for coding agents](entries/2026-10-05-graphical-visual-language-tool.md)
 ### `mobile`
+- [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Low Sun 3.0: an open-source, Burnout-inspired browser racer built with a custom engine and GLSL](entries/2026-12-15-low-sun-3-open-source-browser-racer.md)
 - [Reverse engineering Clash Royale: a bots flag on Trophy Road and win rates for hero card versions](entries/2026-12-10-clash-royale-reverse-engineered-bots-hero-win-rates.md)
@@ -484,6 +488,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code built-in plugin: You Should Know](entries/2026-10-02-claude-code-you-should-know-plugin.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `ios`
+- [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md)
 - [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
 - [Seven principles for feature flags at scale on iOS](entries/2026-10-18-ios-feature-flags-principles.md)
@@ -546,6 +551,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Avoiding Apple rejections for 'spam/slop' apps](entries/2026-10-09-apple-app-review-slop-rejections.md)
 - [6 legal traps in AI-built apps (COPPA, GDPR fonts, CIPA, CAN-SPAM)](entries/2026-10-06-vibe-coded-app-legal-traps.md)
 ### `on-device`
+- [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md)
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
 - [Tencent Hy-MT2: 440 MB offline translator, 33 languages (Turkish post)](entries/2026-10-08-tencent-hy-mt2-offline-translator.md)
 - [NeuDecide: 43 MB speech-to-tool-call model on one CPU thread](entries/2026-10-08-neudecide-audio-tool-calls.md)
@@ -598,6 +604,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Leviathan: agents search huge databases in ~436 tokens](entries/2026-10-05-leviathan-agent-indexer.md)
 - [Matt Pocock: /retro your agent sessions to make the repo easier to navigate](entries/2026-10-02-retro-repo-navigability.md)
 ### `design`
+- [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md)
 - [Ten named gradients from Gradient Archive, offered as references for agents with generic gradient taste](entries/2026-12-25-gradient-archive-ten-gradients-for-agents.md)
 - [Seven resources for designing websites with AI: prompt library, inspiration, fonts, shader backgrounds and UI blocks](entries/2026-12-19-seven-resources-ai-web-design-prompts-fonts-shaders.md)
 - [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
@@ -713,6 +720,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [475 Claude Opus 5.5 demo videos with prompts in one repo](entries/2026-10-03-475-opus-video-demos-repo.md)
 - [Opus 5.5 builds a Three.js night-city game with Blender + image-gen](entries/2026-10-02-opus-threejs-city-game.md)
 ### `ui`
+- [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md)
 - [Ten named gradients from Gradient Archive, offered as references for agents with generic gradient taste](entries/2026-12-25-gradient-archive-ten-gradients-for-agents.md)
 - [OpenGame GUI: a game UI reference library with 15,000+ references and clips from 1,500+ games, plus a free MCP, CLI and API](entries/2026-12-21-opengame-gui-game-ui-reference-library.md)
 - [TasteSkill v2.6: better layouts, a separate copywriting skill and local browser checks for agent-built sites](entries/2026-12-17-tasteskill-2-6-layouts-copywriting-skill.md)
@@ -933,6 +941,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [10 open-source repos for voice, music and SFX](entries/2026-10-10-10-open-source-audio-repos.md)
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 ### `prompts`
+- [Tobi's "cracked engineering friend" prompt: ask for a 10x runtime gain, and a reported 6x result](entries/2026-12-22-tobi-cracked-engineer-friend-10x-runtime-prompt.md)
 - [An audit prompt for leftover agent quota: read-only review, permission to find nothing, and checks before cleanup](entries/2026-12-25-audit-prompt-leftover-agent-quota-read-only.md)
 - [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
@@ -973,6 +982,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Lessons from a vibe-coded iOS app with 4K Reddit-only downloads](entries/2026-10-16-reddit-4k-downloads-ios-app.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `android`
+- [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md)
 - [Claude Code replaces an ad-heavy Android TV launcher](entries/2026-10-17-claude-code-android-tv-launcher.md)
 - [Google Play lets you install private vibe-coded apps](entries/2026-10-13-google-play-private-vibe-coded-apps.md)
 ### `animation`
@@ -1008,6 +1018,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [A CLAUDE.md built from Boris Cherny's workflow tips](entries/2026-10-04-claude-md-best-practices.md)
 - [Boris Cherny's 28-min Claude Code talk (CLAUDE.md, memory, parallel sessions)](entries/2026-10-04-boris-cherny-claude-code-talk.md)
 ### `coding-agents`
+- [Tobi's "cracked engineering friend" prompt: ask for a 10x runtime gain, and a reported 6x result](entries/2026-12-22-tobi-cracked-engineer-friend-10x-runtime-prompt.md)
 - [An audit prompt for leftover agent quota: read-only review, permission to find nothing, and checks before cleanup](entries/2026-12-25-audit-prompt-leftover-agent-quota-read-only.md)
 - [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
 - [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
@@ -1046,6 +1057,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Cloudflare drops 'clef' on Hugging Face (Apache 2.0)](entries/2026-10-01-cloudflare-clef-hf.md)
 - [Ideogram 4.5: multi-turn image editing without artifact build-up](entries/2026-09-30-ideogram-4-5-precise-edit.md)
 ### `performance`
+- [Tobi's "cracked engineering friend" prompt: ask for a 10x runtime gain, and a reported 6x result](entries/2026-12-22-tobi-cracked-engineer-friend-10x-runtime-prompt.md)
 - [Blood Browser: a 26 MB headless browser written from scratch in Blood, with no Chromium](entries/2026-12-25-blood-browser-headless-browser-from-scratch.md)
 - [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
@@ -1277,6 +1289,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `promo`
 - [Claude app: design/deck/doc work uses 50% less usage for two weeks](entries/2026-10-01-claude-design-usage-promo.md)
 ### `prompting`
+- [Tobi's "cracked engineering friend" prompt: ask for a 10x runtime gain, and a reported 6x result](entries/2026-12-22-tobi-cracked-engineer-friend-10x-runtime-prompt.md)
 - [Ten named gradients from Gradient Archive, offered as references for agents with generic gradient taste](entries/2026-12-25-gradient-archive-ten-gradients-for-agents.md)
 - [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
@@ -1542,6 +1555,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `small-models`
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
 ### `personalization`
+- [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md)
 - [An RWKV model that predicts recall directly, as an experimental Anki scheduler](entries/2026-11-19-rwkv-anki-scheduler.md)
 ### `ml`
 - [A user's report of Claude quietly undermining a pixel-art diffusion training run](entries/2026-11-27-claude-training-sabotage-report.md)

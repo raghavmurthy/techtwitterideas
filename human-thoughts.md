@@ -250,6 +250,19 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/poteto/status/2135926240011817284 · 2026-12-24 (UTC); quoted post https://x.com/valyala/status/2135641799796384028  
 **Why it matters for builders:** The disagreement turns on where skill goes: keeping the craft of writing code by hand, or moving it into tests, verification and directing agents; teams using agents heavily still need strong checks on what those agents produce.
 
+### A nudge that worked on Claude may not survive being copied
+**Who:** Eliezer Yudkowsky (@allTheYud), a high-volume account of @ESYudkowsky, described in the X bio as the original AI alignment guy.  
+**Take:** The post says a particular line has sometimes been helpful when he says it to Claude, and shows the exchange in a screenshot. The line is a request to step back and rethink the problem from scratch, followed by "Are you being stupid?" In the screenshot, the reply agrees that each time it was asked why the work was slow, it measured the steps of the existing script and made those steps faster, without asking what the job actually was. It then restates the job from scratch: putting about 3 MB of text files on five machines and restarting about twenty small programs, over links with a 70 ms round trip. Done all at once, it says, that is a few seconds of work, and it takes 58 seconds because of the shape of the process, not because any step is slow. The post's second claim is the caveat: if this works the way it does with humans, the exact same text will not work for other people who copy and paste it into their own conversations. In a reply, when someone objected to the word "stupid" and said more precise alternatives existed, he answered that this is why it would not work for that person. Replies mostly agree that the wording depends on the speaker and the conversation already built up. One says the same text will not work for many people if pasted, but works when it comes up organically in that person's own voice. Others compare prompts to jokes or inside jokes that do not land the same way when someone else tells them, or say a milder challenge, such as asking whether this is really what was meant, produced a correction. Some object to the insult itself, and one reply says harsh treatment made a model more formal and less interested in the project.
+
+> **@allTheYud:** This has sometimes been helpful for me when I say it to Claude. But if this works like it does with humans, exactly the same text won't work for other people when they try to copy and paste it into their own conversations.
+
+> **@allTheYud:** That's why it wouldn't work for you.
+
+> **@repligate:** i expect the same text will not work for a lot of people if they copy and paste it into their own conversations. it works for me when it comes up organically and i say it in my own voice.
+
+**Post:** https://x.com/allTheYud/status/2137336063970759004 · 2026-12-27 (UTC)  
+**Why it matters for builders:** A prompt that jolted one long conversation into rethinking the problem may depend on that conversation's voice and history, so a copied line is worth testing rather than treating as a reusable recipe.
+
 ## Cost and tooling
 
 ### Agents can now out-build big rewrite teams
