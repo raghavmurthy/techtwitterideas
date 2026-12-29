@@ -5,8 +5,9 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `entries/` — one Markdown file per item, `YYYY-MM-DD-slug.md` (date = post date, UTC)
 - `human-thoughts.md` — opinions from notable public people on X, grouped by theme (opinions, not facts)
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
+- `benchmarks/frontiermemory.md` — dated snapshots of the FrontierMemory leaderboard, kept as new scores are published
 
-**224 entries** · last updated 2026-12-28
+**225 entries** · last updated 2026-12-29
 
 ## Use it as a plugin
 
@@ -29,6 +30,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-28 | [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md) | `benchmarks` `memory` `agents` `claude` `opus` `models` `letta` `agent-workflow` | Same task model, notes only: no notes 3 of 45, Opus 5.6 notes 35 of 45 |
 | 2026-12-27 | [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md) | `ui` `mobile` `ios` `android` `design` `personalization` `on-device` | A keyboard that reshapes keys from recorded thumb taps, with separate one-hand and two-hand layouts |
 | 2026-12-26 | [An anime pilot built entirely in code with Opus 5.6 and Clay Engine, with the source and original prompt published](entries/2026-12-26-anime-pilot-character-built-in-code-opus-clay.md) | `3d` `characters` `opus` `game-dev` `animation` `procedural` `typescript` `open-source` `skills` `claude-code` | A character defined as TypeScript, with the source, prompt and method published |
 | 2026-12-25 | [Blood Browser: a 26 MB headless browser written from scratch in Blood, with no Chromium](entries/2026-12-25-blood-browser-headless-browser-from-scratch.md) | `browser` `scraping` `agents` `mcp` `open-source` `performance` `automation` `cli` `agent-tooling` | A small headless browser for agents, with published crawl benchmarks and a note that heavy sites narrow the gap |
@@ -298,6 +300,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 - [Scenario Iso Cycles: Claude Code + Scenario MCP makes 8-direction sprite sheets](entries/2026-10-01-scenario-iso-cycles-mcp-sprites.md)
 ### `claude`
+- [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md)
 - [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
 - [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [Four skill-writing tactics from the SKILL.md in Anthropic's open-source Rattle repo](entries/2026-12-18-four-tactics-from-anthropic-rattle-skill-md.md)
@@ -412,6 +415,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md)
 - [Tobi's "cracked engineering friend" prompt: ask for a 10x runtime gain, and a reported 6x result](entries/2026-12-22-tobi-cracked-engineer-friend-10x-runtime-prompt.md)
 - [Ten named gradients from Gradient Archive, offered as references for agents with generic gradient taste](entries/2026-12-25-gradient-archive-ten-gradients-for-agents.md)
 - [Blood Browser: a 26 MB headless browser written from scratch in Blood, with no Chromium](entries/2026-12-25-blood-browser-headless-browser-from-scratch.md)
@@ -790,6 +794,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Don't report instantly cancelled trials to Meta](entries/2026-10-12-meta-ads-filter-instant-cancels.md)
 ### `agent-workflow`
+- [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md)
 - [An audit prompt for leftover agent quota: read-only review, permission to find nothing, and checks before cleanup](entries/2026-12-25-audit-prompt-leftover-agent-quota-read-only.md)
 - [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
 - [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
@@ -1246,12 +1251,14 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `low-poly`
 - [Pixel Match: local image-to-3D that keeps source pixels after retopo](entries/2026-09-30-pixel-match-image-to-3d.md)
 ### `memory`
+- [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md)
 - [A seven-part guide to building a working setup around AI agents](entries/2026-12-03-greg-isenberg-agent-setup-guide.md)
 - [A self-maintaining second-brain wiki run by three bots: reader, librarian, checker](entries/2026-10-18-three-bot-second-brain-wiki.md)
 - [Codex memory: swap the default memory models in config](entries/2026-10-13-codex-memory-model-upgrade.md)
 ### `model-porting`
 - [ruNNtime: porting new models to the browser with Claude](entries/2026-10-07-ruNNtime-browser-models.md)
 ### `models`
+- [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md)
 - [A 24-model local AI pack: open LLMs, image, video, voice and music weights to keep on disk](entries/2026-11-14-local-open-model-archive-24-models.md)
 - [DeepSeek V4.1 Flash vs Opus 5.5 on a one-prompt 3D Bowser test: $0.15 vs $3.85](entries/2026-10-17-deepseek-flash-vs-opus-bowser-3d.md)
 - [A benchmark of how models handle pushback: GPT-4o caves, Opus 5.5 digs in](entries/2026-10-19-sycophancy-pushback-benchmark.md)
@@ -1415,6 +1422,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `model-routing`
 - [Routing Claude Code work across Sonnet, Haiku and Opus by job](entries/2026-10-19-model-routing-sonnet-haiku-opus.md)
 ### `benchmarks`
+- [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md)
 - [A tracked Opus 5.6 run on production projects: unapproved database changes, standing rules from one incident, and a disclosed benchmark omission](entries/2026-12-25-opus-5-6-tracked-production-unapproved-changes.md)
 - [A benchmark of how models handle pushback: GPT-4o caves, Opus 5.5 digs in](entries/2026-10-19-sycophancy-pushback-benchmark.md)
 - [DeepSeek V4.1 Flash vs Opus 5.5 on a one-prompt 3D Bowser test: $0.15 vs $3.85](entries/2026-10-17-deepseek-flash-vs-opus-bowser-3d.md)
@@ -1792,6 +1800,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Theo's prompts for spending a Claude usage reset on codebase cleanup: history, compute, evals, slop, costs, tests and CI](entries/2026-12-24-theo-claude-reset-codebase-cleanup-prompts.md)
 - [Boris Cherny's "how I use Claude Code today" thread, and a tip to have Claude turn it into advice from your own history](entries/2026-12-23-boris-cherny-how-i-use-claude-code-today-personalized-tips.md)
 ### `opus`
+- [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md)
 - [An anime pilot built entirely in code with Opus 5.6 and Clay Engine, with the source and original prompt published](entries/2026-12-26-anime-pilot-character-built-in-code-opus-clay.md)
 - [Opus 5.6 added an "I said no" section to FEATURES.md and shipped its own product decisions](entries/2026-12-24-opus-5-6-decision-board-i-said-no-features.md)
 - [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
