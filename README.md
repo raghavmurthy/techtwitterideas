@@ -30,6 +30,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-28 | [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md) | `vfx` `ios` `tracking` `camera` `blender` `open-source` `video` `3d` | Phone capture that keeps video, depth and camera motion together, so backgrounds can be replaced without a green screen |
+| 2026-12-28 | [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md) | `game-dev` `3d` `characters` `3d-assets` `rigging` `animation` `mcp` `agents` `blender` `unity` `licensing` | Rigged characters an agent can fetch, usable in games that are sold, but not redistributable as files |
 | 2026-12-28 | [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md) | `benchmarks` `memory` `agents` `claude` `opus` `models` `letta` `agent-workflow` | Same task model, notes only: no notes 3 of 45, Opus 5.6 notes 35 of 45 |
 | 2026-12-27 | [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md) | `ui` `mobile` `ios` `android` `design` `personalization` `on-device` | A keyboard that reshapes keys from recorded thumb taps, with separate one-hand and two-hand layouts |
 | 2026-12-26 | [An anime pilot built entirely in code with Opus 5.6 and Clay Engine, with the source and original prompt published](entries/2026-12-26-anime-pilot-character-built-in-code-opus-clay.md) | `3d` `characters` `opus` `game-dev` `animation` `procedural` `typescript` `open-source` `skills` `claude-code` | A character defined as TypeScript, with the source, prompt and method published |
@@ -345,6 +347,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [SEO: agent-assisted backlink outreach](entries/2026-10-07-agent-backlink-outreach.md)
 - [OpenCut: open-source CapCut alternative with an MCP server](entries/2026-10-01-opencut-open-source-capcut.md)
 ### `mcp`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
 - [Blood Browser: a 26 MB headless browser written from scratch in Blood, with no Chromium](entries/2026-12-25-blood-browser-headless-browser-from-scratch.md)
 - [Pamba: an MCP pitched as letting agents create, warm, schedule and measure TikTok, Instagram and Facebook accounts](entries/2026-11-07-pamba-mcp-agent-social-posting.md)
 - [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
@@ -415,6 +418,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 - [universal-modder: skills + fal MCP so Claude Code can mod PC games](entries/2026-10-01-universal-modder-claude-game-modding.md)
 ### `agents`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
 - [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md)
 - [Tobi's "cracked engineering friend" prompt: ask for a 10x runtime gain, and a reported 6x result](entries/2026-12-22-tobi-cracked-engineer-friend-10x-runtime-prompt.md)
 - [Ten named gradients from Gradient Archive, offered as references for agents with generic gradient taste](entries/2026-12-25-gradient-archive-ten-gradients-for-agents.md)
@@ -492,6 +496,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code built-in plugin: You Should Know](entries/2026-10-02-claude-code-you-should-know-plugin.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `ios`
+- [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md)
 - [Nolu: a phone keyboard that learns where the thumbs land and reshapes its keys](entries/2026-12-27-nolu-keyboard-reshapes-keys-to-thumb-taps.md)
 - [Opus 5.6 deleted features from a fully automated iOS app, and the approval changelog did not mention it](entries/2026-12-24-opus-5-6-deleted-ios-features-changelog-omission.md)
 - [Greg Isenberg's guide to building and running a mobile app alone with a fleet of six AI agents](entries/2026-12-18-greg-isenberg-one-person-ai-agent-mobile-app-guide.md)
@@ -514,6 +519,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Apple Search Ads playbook for indie apps](entries/2026-10-13-apple-search-ads-playbook.md)
 - [Avoiding Apple rejections for 'spam/slop' apps](entries/2026-10-09-apple-app-review-slop-rejections.md)
 ### `blender`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
+- [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md)
 - [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
 - [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
 - [From a cheap mobile-game look to Ghost of Tsushima vibes: an Opus 5.6 prompt for a AAA-style samurai scene](entries/2026-12-23-opus-5-6-ghost-of-tsushima-style-scene-prompt.md)
@@ -630,6 +637,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Prompt: output architecture as a C4 model in HTML (Japanese)](entries/2026-10-10-c4-architecture-html-prompt.md)
 - [oh-my-mermaid: architecture diagrams from a codebase via Claude Code](entries/2026-10-08-oh-my-mermaid-architecture-diagrams.md)
 ### `game-dev`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
 - [An anime pilot built entirely in code with Opus 5.6 and Clay Engine, with the source and original prompt published](entries/2026-12-26-anime-pilot-character-built-in-code-opus-clay.md)
 - [A rendering-pipeline prompt for better-looking AI-built games: HDRI lighting, PBR materials, shadows and post-processing](entries/2026-12-22-aaa-rendering-pipeline-prompt-for-ai-built-games.md)
 - [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
@@ -740,6 +748,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Graphical: design visual languages and style components for coding agents](entries/2026-10-05-graphical-visual-language-tool.md)
 - [Emil Kowalski skills: /mobile-native and /break-ui](entries/2026-10-04-emil-kowalski-mobile-native-break-ui.md)
 ### `video`
+- [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md)
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 - [GPT-6.3 Astra fine print: launch videos are code, video understanding is a tool, and Persistent mode is time-based](entries/2026-12-12-gpt-6-3-astra-fine-print-code-videos-persistent-mode.md)
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
@@ -751,6 +760,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Launch video from HTML + GSAP rendered by HyperFrames](entries/2026-10-08-hyperframes-launch-video.md)
 - [20 repos for agent-made motion design (claude-motion, HyperFrames, Remotion, GSAP)](entries/2026-10-08-20-motion-design-repos.md)
 ### `3d`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
+- [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md)
 - [An anime pilot built entirely in code with Opus 5.6 and Clay Engine, with the source and original prompt published](entries/2026-12-26-anime-pilot-character-built-in-code-opus-clay.md)
 - [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
@@ -914,6 +925,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Mixar: a team of AI agents that model, texture and light a 3D scene](entries/2026-10-01-mixar-multi-agent-3d.md)
 - [Opus 5.5 prompting tips from Anthropic's guide (summary)](entries/2026-09-28-opus-5-5-prompting-tips.md)
 ### `open-source`
+- [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md)
 - [Blood Browser: a 26 MB headless browser written from scratch in Blood, with no Chromium](entries/2026-12-25-blood-browser-headless-browser-from-scratch.md)
 - [An anime pilot built entirely in code with Opus 5.6 and Clay Engine, with the source and original prompt published](entries/2026-12-26-anime-pilot-character-built-in-code-opus-clay.md)
 - [sabotage-finder: a skill and local scanner for unrequested guardrails, faked results and changes an agent did not report](entries/2026-12-25-sabotage-finder-skill-unrequested-agent-changes.md)
@@ -991,6 +1003,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Claude Code replaces an ad-heavy Android TV launcher](entries/2026-10-17-claude-code-android-tv-launcher.md)
 - [Google Play lets you install private vibe-coded apps](entries/2026-10-13-google-play-private-vibe-coded-apps.md)
 ### `animation`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
 - [An anime pilot built entirely in code with Opus 5.6 and Clay Engine, with the source and original prompt published](entries/2026-12-26-anime-pilot-character-built-in-code-opus-clay.md)
 - [Getting the most out of Opus 5.6: give it the full problem, a way to check its work, and a clear review budget](entries/2026-12-21-getting-the-most-out-of-opus-5-6-guide.md)
 - [Squirrel View: an open-source, fully procedural 30-second film made from Python and Blender Cycles with Opus 5.6](entries/2026-12-22-squirrel-view-open-source-procedural-film-opus-5-6.md)
@@ -1110,6 +1123,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [10 open-source repos for voice, music and SFX](entries/2026-10-10-10-open-source-audio-repos.md)
 - [Paradee: Kokoro TTS distilled to 8M params (9 MB)](entries/2026-10-07-paradee-8m-tts.md)
 ### `unity`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
 - [Rage-prompting a game-building agent swarm: parallel versions, headless bot testing and game-feel vocabulary](entries/2026-12-12-rage-prompting-game-agent-swarm-bot-testing.md)
 - [A prompt that audits agent-facing docs, converts rules into checks, and ablation-tests what's left](entries/2026-12-03-agent-text-ablation-audit-prompt.md)
 - [A game-dev vocabulary list to give an AI when building a game](entries/2026-12-05-game-dev-vocabulary-for-prompting.md)
@@ -1240,6 +1254,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [The "boring pages" an AI-built app still needs before launch](entries/2026-10-19-legal-pages-before-launch.md)
 - [6 legal traps in AI-built apps (COPPA, GDPR fonts, CIPA, CAN-SPAM)](entries/2026-10-06-vibe-coded-app-legal-traps.md)
 ### `licensing`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
 - [A 24-model local AI pack: open LLMs, image, video, voice and music weights to keep on disk](entries/2026-11-14-local-open-model-archive-24-models.md)
 - [Hugging Bay: searchable model hub with checksums, torrents and MCP](entries/2026-10-05-hugging-bay-model-hub.md)
 ### `limits`
@@ -1661,6 +1676,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `voiceover`
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
 ### `camera`
+- [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md)
 - [A Claude skill that turns a voiceover into a Vox-style animated map video, all in code](entries/2026-12-06-vox-style-map-animation-from-voiceover.md)
 ### `gpt`
 - [Same photo, same prompt: ChatGPT, Gemini and Claude asked to recreate a person in Blender](entries/2026-12-15-same-photo-prompt-blender-recreation-model-comparison.md)
@@ -1706,6 +1722,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `blendshapes`
 - [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
 ### `characters`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
 - [An anime pilot built entirely in code with Opus 5.6 and Clay Engine, with the source and original prompt published](entries/2026-12-26-anime-pilot-character-built-in-code-opus-clay.md)
 - [Google's GNM Prediction: turn images and monocular video into expressive 3D head meshes with OpenXR blendshapes](entries/2026-12-17-google-gnm-prediction-image-video-to-3d-head-meshes.md)
 - [Humanoit: an open-source browser editor for sculpting, dressing, grooming and animating 3D humans](entries/2026-12-16-humanoit-open-source-browser-3d-character-editor.md)
@@ -1752,12 +1769,14 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 - [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
 - [Hyderabad as a Game of Thrones-style intro: 727,586 OpenStreetMap buildings turned into miniatures in Blender, now an open workflow](entries/2026-12-14-hyderabad-game-of-thrones-intro-osm-blender.md)
 ### `rigging`
+- [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md)
 - [Twelve free repos for an agent to rig, clean and animate a 3D hero in Blender with code](entries/2026-12-17-twelve-repos-agent-rig-animate-blender-hero.md)
 ### `rive`
 - [A multiplayer 4v4 arcade soccer game built in Rive with the Rive CLI and Astra 6.3](entries/2026-12-17-rive-multiplayer-soccer-game-built-with-agent.md)
 ### `textures`
 - [Comfy Tatami: open-weight, commercially usable PBR material estimation from one texture image](entries/2026-12-16-comfy-tatami-open-weight-pbr-material-estimation.md)
 ### `vfx`
+- [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md)
 - [Prototype game VFX with a fast video model, then rebuild them as real-time GLSL effects with a coding agent](entries/2026-12-17-video-model-prototype-to-realtime-glsl-vfx.md)
 ### `video-generation`
 - [Mischief 2: an AI video model priced at 2 cents a second, built on MiniMax H3](entries/2026-12-21-mischief-2-ai-video-model-two-cents-per-second.md)
@@ -1822,6 +1841,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 ### `creative-coding`
 - [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
 ### `tracking`
+- [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md)
 - [Drawing cars on a kitchen counter: finger-tracked sketches turned into animated vehicles with Python, OpenCV and NumPy](entries/2026-12-23-drawing-cars-on-kitchen-counter-opencv-numpy.md)
 ### `cycles`
 - [Opus 5.6 in Blender through MCP: a first-prompt versus final-prompt Dune-style desert scene, with the final prompt](entries/2026-12-22-opus-5-6-blender-dune-desert-scene-prompt.md)
