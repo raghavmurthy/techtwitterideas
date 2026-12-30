@@ -7,7 +7,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 - `benchmarks/frontiermemory.md` — dated snapshots of the FrontierMemory leaderboard, kept as new scores are published
 
-**225 entries** · last updated 2026-12-29
+**229 entries** · last updated 2026-12-30
 
 ## Use it as a plugin
 
@@ -30,6 +30,8 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-29 | [Theo's case against SSH for working with coding agents: terminal redraws, keystroke round trips, and local rendering or Mosh](entries/2026-12-29-theo-case-against-ssh-for-coding-agents.md) | `ssh` `mosh` `agents` `coding-agents` `terminals` `remote-development` `t3-code` `latency` `agent-workflow` | A remote terminal redraws and round-trips every keystroke, so a local-render client or Mosh holds up better on bad wifi |
+| 2026-12-29 | [Finding apps people say they will pay for by searching open GitHub issues, sorted by upvotes](entries/2026-12-29-github-issues-willing-to-pay-sorted-by-upvotes.md) | `product-research` `github` `indie-dev` `market-research` `issues` `startups` `agents` | Open issues that mention willingness to pay, ranked by reactions, treated as a signal rather than a sale |
 | 2026-12-28 | [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md) | `vfx` `ios` `tracking` `camera` `blender` `open-source` `video` `3d` | Phone capture that keeps video, depth and camera motion together, so backgrounds can be replaced without a green screen |
 | 2026-12-28 | [OpenGame GCD: 2,300+ rigged and animated 3D characters, free for games, with a no-key MCP server, CLI and API](entries/2026-12-28-opengame-gcd-rigged-3d-character-library.md) | `game-dev` `3d` `characters` `3d-assets` `rigging` `animation` `mcp` `agents` `blender` `unity` `licensing` | Rigged characters an agent can fetch, usable in games that are sold, but not redistributable as files |
 | 2026-12-28 | [FrontierMemory by Letta: how well models leave notes for the next agent, with Opus 5.6 far ahead](entries/2026-12-28-frontiermemory-letta-notes-for-next-agent.md) | `benchmarks` `memory` `agents` `claude` `opus` `models` `letta` `agent-workflow` | Same task model, notes only: no notes 3 of 45, Opus 5.6 notes 35 of 45 |
