@@ -7,7 +7,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 - `benchmarks/frontiermemory.md` — dated snapshots of the FrontierMemory leaderboard, kept as new scores are published
 
-**229 entries** · last updated 2026-12-30
+**233 entries** · last updated 2026-12-31
 
 ## Use it as a plugin
 
@@ -30,6 +30,10 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2026-12-30 | [Blind code review: Opus 5.6 and GPT-6.3 Astra picked their own code in 15 of 18 verdicts, while Gemini 4 Neon did not](entries/2026-12-30-blind-code-review-models-pick-their-own-code.md) | `code-review` `verification` `opus` `agents` `coding-agents` `benchmark` `model-comparison` `agent-workflow` | Opus and Astra picked their own code far above chance, so review with a different model |
+| 2026-12-30 | [Same model, different harness: a terminal session kept checking and fixing its work, while the app stopped at the first version](entries/2026-12-30-terminal-kept-fixing-while-app-stopped-at-first-version.md) | `claude-code` `terminals` `agents` `coding-agents` `agent-workflow` `opus` `verification` `harness` | One run each, and the app was in the cloud while the terminal was local, so the harness gap is suggestive rather than proven |
+| 2026-12-30 | [How YC startups choreograph an AI launch on X: proximity, one sentence, early users, and staggered distribution](entries/2026-12-30-yc-startup-launch-choreography-on-x.md) | `launch` `marketing` `growth` `startups` `distribution` `video` `yc` | A 14-step launch plan, with replies warning that paid creator waves fade if the enthusiasm is not real |
+| 2026-12-29 | [Filter DNS as a daily security step: Cisco Umbrella or OpenDNS, NextDNS, and Quad9](entries/2026-12-29-filter-dns-umbrella-nextdns-quad9.md) | `security` `dns` `checklist` `ops` | A short security tip to filter DNS, turn on the security features, and review the logs |
 | 2026-12-29 | [Theo's case against SSH for working with coding agents: terminal redraws, keystroke round trips, and local rendering or Mosh](entries/2026-12-29-theo-case-against-ssh-for-coding-agents.md) | `ssh` `mosh` `agents` `coding-agents` `terminals` `remote-development` `t3-code` `latency` `agent-workflow` | A remote terminal redraws and round-trips every keystroke, so a local-render client or Mosh holds up better on bad wifi |
 | 2026-12-29 | [Finding apps people say they will pay for by searching open GitHub issues, sorted by upvotes](entries/2026-12-29-github-issues-willing-to-pay-sorted-by-upvotes.md) | `product-research` `github` `indie-dev` `market-research` `issues` `startups` `agents` | Open issues that mention willingness to pay, ranked by reactions, treated as a signal rather than a sale |
 | 2026-12-28 | [Witness: a free, open-source iPhone Pro VFX camera that records video with LiDAR, TrueDepth and camera motion for Blender and other tools](entries/2026-12-28-witness-iphone-vfx-camera-lidar-truedepth.md) | `vfx` `ios` `tracking` `camera` `blender` `open-source` `video` `3d` | Phone capture that keeps video, depth and camera motion together, so backgrounds can be replaced without a green screen |

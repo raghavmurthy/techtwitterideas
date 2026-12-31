@@ -263,6 +263,19 @@ Opinions and takes from notable public people on X. These are **opinions, not fa
 **Post:** https://x.com/allTheYud/status/2137336063970759004 · 2026-12-27 (UTC)  
 **Why it matters for builders:** A prompt that jolted one long conversation into rethinking the problem may depend on that conversation's voice and history, so a copied line is worth testing rather than treating as a reusable recipe.
 
+### Ask whether the recommendation is one you would risk your life on
+**Who:** lauren (@poteto), who works on Grok at SpaceXSI, per the X bio.  
+**Take:** The post introduces a prompt being tried: ask whether there is high conviction in the recommendations, and whether one would be willing to risk one's life for those decisions. In follow-ups, lauren says it is also a good question to ask teammates, and explains the intended use: not a literal life-or-death test, but a fun shorthand for telling a project coordinator to research its recommendations before it comes back with a proposal from one of its agents. A later reply jokes by asking whether someone is willing to risk their life for a reply. The point of the take is to force a coordinating agent, or a teammate, to check the proposal before presenting it, rather than to treat the dramatic wording as a safety guarantee.
+
+> **@poteto:** new prompt i'm trying "do you have high conviction in your recommendations? would you be willing to risk your life for these decisions?"
+
+> **@poteto:** good question to ask your teammates too
+
+> **@poteto:** lol probably not, but i find it a fun shorthand to tell the project coordinator to research its recommendations before it comes to me with a proposal from one of its agents
+
+**Post:** https://x.com/poteto/status/2138460115108057535 · 2026-12-31 (UTC)  
+**Why it matters for builders:** Before accepting a plan from a coordinator agent, ask it to show the research behind the recommendation and how sure it is, instead of treating the first proposal as settled.
+
 ## Cost and tooling
 
 ### Agents can now out-build big rewrite teams
