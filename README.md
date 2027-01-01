@@ -7,7 +7,7 @@ Curated notes on AI, 3D and developer-tool ideas from public posts. Each entry c
 - `processed.json` — every URL turned into an entry or a take, so future runs skip it
 - `benchmarks/frontiermemory.md` — dated snapshots of the FrontierMemory leaderboard, kept as new scores are published
 
-**233 entries** · last updated 2026-12-31
+**234 entries** · last updated 2027-01-01
 
 ## Use it as a plugin
 
@@ -30,6 +30,7 @@ Then run `/techtwitterideas` or ask "what's out there for X".
 
 | Date | Title | Tags | Why it matters |
 |---|---|---|---|
+| 2027-01-01 | [Adding "PBR MATERIALS" to a prompt to make AI-built games look more alive](entries/2027-01-01-xqc-pbr-materials-prompt-for-ai-built-games.md) | `prompting` `pbr` `game-dev` `rendering` `materials` `ai-games` | A short material phrase can change how generated game surfaces respond to light, with replies noting lighting and style limits |
 | 2026-12-30 | [Blind code review: Opus 5.6 and GPT-6.3 Astra picked their own code in 15 of 18 verdicts, while Gemini 4 Neon did not](entries/2026-12-30-blind-code-review-models-pick-their-own-code.md) | `code-review` `verification` `opus` `agents` `coding-agents` `benchmark` `model-comparison` `agent-workflow` | Opus and Astra picked their own code far above chance, so review with a different model |
 | 2026-12-30 | [Same model, different harness: a terminal session kept checking and fixing its work, while the app stopped at the first version](entries/2026-12-30-terminal-kept-fixing-while-app-stopped-at-first-version.md) | `claude-code` `terminals` `agents` `coding-agents` `agent-workflow` `opus` `verification` `harness` | One run each, and the app was in the cloud while the terminal was local, so the harness gap is suggestive rather than proven |
 | 2026-12-30 | [How YC startups choreograph an AI launch on X: proximity, one sentence, early users, and staggered distribution](entries/2026-12-30-yc-startup-launch-choreography-on-x.md) | `launch` `marketing` `growth` `startups` `distribution` `video` `yc` | A 14-step launch plan, with replies warning that paid creator waves fade if the enthusiasm is not real |
